@@ -8,6 +8,7 @@
   "exports": {
     ".": "./src/index.ts",
     "./brand": "./src/brand.ts",
+    "./logo": "./src/logo.ts",
     "./theme": "./src/theme/index.ts",
     "./units": "./src/units.ts",
     "./weather": "./src/weather.ts"
@@ -17,9 +18,11 @@
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run",
     "contrast": "tsx scripts/contrast.ts",
-    "tokens:export": "tsx scripts/export-tokens.ts"
+    "tokens:export": "tsx scripts/export-tokens.ts",
+    "brand:icons": "tsx scripts/brand-icons.ts"
   },
   "devDependencies": {
+    "sharp": "0.35.5",
     "tsx": "^4.23.15",
     "vitest": "^5.1.2"
   }
