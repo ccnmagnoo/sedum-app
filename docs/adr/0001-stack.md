@@ -29,7 +29,10 @@ Minimum OS versions are the ones required by SDK 58; confirm them in the SDK 58 
 ## Not decided yet (owner input required)
 
 - **iOS `bundleIdentifier` and Android `package`**: permanent after publishing. Not set in `app.config.ts` until the domain is secured (SPECS 16).
-- EAS project id and build profiles: created when the owner links an Expo account (M0 output "app opens on iOS and Android" needs a dev build).
+- EAS build profiles live in `apps/mobile/eas.json` (`development`, `preview`, `production`, SPECS 4.10).
+  `APP_VARIANT=development|preview` gives throwaway identifiers `com.anonymous.sedum.dev` / `.preview` so test
+  builds can be installed. They are **not** the permanent identifiers; `production` stays without one and EAS
+  refuses to build it until the owner sets the real identifiers here.
 
 ## Consequences
 

@@ -2,10 +2,17 @@ import type { ExpoConfig } from 'expo/config';
 import { APP_NAME } from '../../packages/shared/src/brand.ts';
 import { palette } from '../../packages/shared/src/theme/tokens.ts';
 
-// Permanent identifiers (iOS bundleIdentifier / Android package) are intentionally NOT set:
+// Permanent identifiers (iOS bundleIdentifier / Android package) for production are intentionally NOT set:
 // they cannot change after publishing and wait for the owner's domain (CLAUDE.md, SPECS 16).
+// Development/preview builds use a throwaway identifier so they can be installed for testing (ADR 0001).
+const variant = process.env.APP_VARIANT;
+const TEMP_DEV_ID = 'com.anonymous.sedum';
+const devId = variant === 'development' ? `${TEMP_DEV_ID}.dev` : variant === 'preview' ? `${TEMP_DEV_ID}.preview` : undefined;
+/** EAS project @ccnmagnoo/sedum (public identifier, not a secret). */
+const EAS_PROJECT_ID = '4219e2aa-11ca-4d17-95f8-7280ba66f8f7';
+
 const config: ExpoConfig = {
-  name: APP_NAME,
+  name: variant === 'development' ? `${APP_NAME} (dev)` : APP_NAME,
   slug: 'sedum',
   scheme: 'sedum',
   version: '0.1.0',
@@ -13,8 +20,9 @@ const config: ExpoConfig = {
   icon: './assets/icon.png',
   userInterfaceStyle: 'automatic',
   backgroundColor: palette.light.bg,
-  ios: { supportsTablet: true },
+  ios: { supportsTablet: true, ...(devId ? { bundleIdentifier: devId } : {}) },
   android: {
+    ...(devId ? { package: devId } : {}),
     adaptiveIcon: {
       backgroundColor: palette.light.bg,
       foregroundImage: './assets/android-icon-foreground.png',
@@ -41,6 +49,7 @@ const config: ExpoConfig = {
     ],
   ],
   experiments: { typedRoutes: true },
+  extra: { eas: { projectId: EAS_PROJECT_ID } },
 };
 
 export default config;
