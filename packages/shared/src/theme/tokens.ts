@@ -75,6 +75,9 @@ export const layout = {
   hairlineWidth: 1,
 } as const;
 
+/** Fixed component sizes (photo thumbnails, hero photo, pot gauge, icons). */
+export const size = { icon: 20, gauge: 44, thumb: 56, hero: 280 } as const;
+
 export const radius = { card: 24, sheet: 28, photo: 20, chip: 12, pill: 999 } as const;
 
 /** Font families: loaded in the app with expo-font (Fraunces + DM Sans, SIL OFL). */
