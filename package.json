@@ -1,0 +1,30 @@
+{
+  "name": "sedum",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm i18n:check",
+    "lint": "pnpm -r --parallel run lint",
+    "typecheck": "pnpm -r --parallel run typecheck",
+    "test": "pnpm -r run test",
+    "i18n:check": "node scripts/i18n-check.mjs",
+    "design:contrast": "pnpm --filter @sedum/shared run contrast",
+    "fixtures:golden": "node scripts/fixtures-golden.mjs",
+    "mobile:dev": "pnpm --filter @sedum/mobile run dev",
+    "api:dev": "pnpm --filter @sedum/api run dev"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^24.0.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^9.39.5",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.0.0",
+    "vitest": "^5.1.2"
+  }
+}

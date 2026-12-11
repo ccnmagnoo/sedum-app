@@ -1,0 +1,5 @@
+# Cloudflare Worker (D-07). Endpoints, D1, KV and secrets arrive in M3 (SPECS 13).
+# Secrets (Pl@ntNet, Plant.id, Open-Meteo, RevenueCat) are set with `wrangler secret put`, never committed.
+name = "sedum-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"

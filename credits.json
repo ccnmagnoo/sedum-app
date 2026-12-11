@@ -1,0 +1,21 @@
+{
+  "fonts": [
+    {
+      "name": "Fraunces",
+      "package": "@expo-google-fonts/fraunces",
+      "license": "SIL Open Font License 1.1",
+      "verified": "2026-12-11",
+      "source": "node_modules/@expo-google-fonts/fraunces/LICENSE_FONT"
+    },
+    {
+      "name": "DM Sans",
+      "package": "@expo-google-fonts/dm-sans",
+      "license": "SIL Open Font License 1.1",
+      "verified": "2026-12-11",
+      "source": "node_modules/@expo-google-fonts/dm-sans/LICENSE_FONT"
+    }
+  ],
+  "icons": [],
+  "images": [],
+  "data": []
+}

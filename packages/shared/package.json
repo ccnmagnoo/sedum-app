@@ -1,0 +1,25 @@
+{
+  "name": "@sedum/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./brand": "./src/brand.ts",
+    "./theme": "./src/theme/index.ts",
+    "./units": "./src/units.ts"
+  },
+  "scripts": {
+    "lint": "eslint --config ../../eslint.config.mjs src test scripts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "contrast": "tsx scripts/contrast.ts",
+    "tokens:export": "tsx scripts/export-tokens.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "vitest": "^5.1.2"
+  }
+}
