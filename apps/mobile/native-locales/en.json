@@ -1,0 +1,6 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "The camera is used to take a photo of your plant. The photo stays on this device.",
+    "NSPhotoLibraryUsageDescription": "Choose a photo of your plant. The photo stays on this device."
+  }
+}

@@ -47,7 +47,26 @@ const config: ExpoConfig = {
         dark: { backgroundColor: palette.dark.bg },
       },
     ],
+    // Local notifications only (SPECS 10): no push entitlement.
+    ['expo-notifications', { color: palette.light.primary, enableRemoteNotifications: false }],
+    // Cover photo only: no video, so no microphone. Permission texts are localized via `locales` below.
+    [
+      'expo-image-picker',
+      {
+        microphonePermission: false,
+        cameraPermission: 'The camera is used to take a photo of your plant. The photo stays on this device.',
+        photosPermission: 'Choose a photo of your plant. The photo stays on this device.',
+      },
+    ],
+    'expo-file-system',
+    '@react-native-community/datetimepicker',
   ],
+  // System permission dialogs in the user's language (SPECS 4.6).
+  locales: {
+    es: './native-locales/es.json',
+    en: './native-locales/en.json',
+    'pt-BR': './native-locales/pt-BR.json',
+  },
   experiments: { typedRoutes: true },
   extra: { eas: { projectId: EAS_PROJECT_ID } },
 };

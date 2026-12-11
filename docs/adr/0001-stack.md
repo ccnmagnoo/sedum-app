@@ -24,6 +24,22 @@ SPECS 4.2–4.3 fix the stack and ask to record the stable Expo SDK at the start
 | Backend | Cloudflare Workers + Hono 5 (skeleton only until M3) |
 | Package manager | pnpm 9 workspaces with `node-linker=hoisted` (most reliable layout for Metro) |
 
+### Added in M2 (versions from SDK 58 `bundledNativeModules.json`)
+
+| Area | Choice |
+|---|---|
+| UI state | `zustand` 5 |
+| Notifications | `expo-notifications` 58.1 (plugin with `enableRemoteNotifications: false`: local only) |
+| Animation / gestures | `react-native-reanimated` 4.7 + `react-native-worklets` 0.13, `react-native-gesture-handler` 3.3 |
+| Vector drawing | `react-native-svg` 15.16 (pot gauge and drop; Skia not needed yet, SPECS 4.5) |
+| Images | `expo-image` 58, `expo-image-picker` 58 (no microphone), `expo-image-manipulator` 58, `expo-file-system` 58 |
+| Lists | `@shopify/flash-list` 2.3 (the version Expo bundles for SDK 58) |
+| Date/time pickers | `@react-native-community/datetimepicker` 9.2 (native pickers on both platforms) |
+| Effects | `expo-glass-effect` 58 (only behind `isLiquidGlassAvailable()` and "Reduce transparency") |
+| Misc | `expo-haptics` 58, `expo-crypto` 58 (`randomUUID` for ids) |
+
+System permission texts are localized through `locales` in `app.config.ts` (`apps/mobile/native-locales/*.json`).
+
 Minimum OS versions are the ones required by SDK 58; confirm them in the SDK 58 changelog when configuring EAS (`docs/adr` update at that time).
 
 ## Not decided yet (owner input required)
