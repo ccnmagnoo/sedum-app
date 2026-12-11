@@ -1,0 +1,24 @@
+{
+  "id": "opuntia_microdasys",
+  "scientific_name": "Opuntia microdasys",
+  "synonyms": [],
+  "genus": "Opuntia",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Orejas de conejo"
+    ],
+    "en": [
+      "Bunny ears cactus"
+    ],
+    "pt": [
+      "Palma-orelha-de-coelho"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

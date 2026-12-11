@@ -1,0 +1,24 @@
+{
+  "id": "kalanchoe_luciae",
+  "scientific_name": "Kalanchoe luciae",
+  "synonyms": [],
+  "genus": "Kalanchoe",
+  "family": "Crassulaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Kalanchoe luciae"
+    ],
+    "en": [
+      "Flapjack plant"
+    ],
+    "pt": [
+      "Calanchoê-luciae"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

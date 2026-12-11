@@ -1,0 +1,24 @@
+{
+  "id": "sempervivum_arachnoideum",
+  "scientific_name": "Sempervivum arachnoideum",
+  "synonyms": [],
+  "genus": "Sempervivum",
+  "family": "Crassulaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Siempreviva de telaraña"
+    ],
+    "en": [
+      "Cobweb houseleek"
+    ],
+    "pt": [
+      "Sempre-viva-teia-de-aranha"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

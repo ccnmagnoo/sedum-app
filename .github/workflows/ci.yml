@@ -20,6 +20,9 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
       - run: pnpm design:contrast
+      - run: pnpm --filter @sedum/catalog validate
+      - name: Golden fixtures match the reference
+        run: pnpm fixtures:golden && git diff --exit-code packages/engine/test/fixtures/golden.json
       - name: expo-doctor
         working-directory: apps/mobile
         run: npx expo-doctor

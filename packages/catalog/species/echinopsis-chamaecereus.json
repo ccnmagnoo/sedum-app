@@ -1,0 +1,26 @@
+{
+  "id": "echinopsis_chamaecereus",
+  "scientific_name": "Echinopsis chamaecereus",
+  "synonyms": [
+    "Chamaecereus silvestrii"
+  ],
+  "genus": "Echinopsis",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Cactus maní"
+    ],
+    "en": [
+      "Peanut cactus"
+    ],
+    "pt": [
+      "Cacto-amendoim"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

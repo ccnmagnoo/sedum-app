@@ -1,0 +1,27 @@
+{
+  "id": "epipremnum_aureum",
+  "scientific_name": "Epipremnum aureum",
+  "synonyms": [
+    "Scindapsus aureus"
+  ],
+  "genus": "Epipremnum",
+  "family": "Araceae",
+  "growth_form": "tropical_foliage",
+  "profile_id": "tropical_foliage",
+  "common_names": {
+    "es": [
+      "Potus"
+    ],
+    "en": [
+      "Pothos",
+      "Devil's ivy"
+    ],
+    "pt": [
+      "Jiboia"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

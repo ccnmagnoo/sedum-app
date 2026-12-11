@@ -1,0 +1,26 @@
+{
+  "id": "dracaena_angolensis",
+  "scientific_name": "Dracaena angolensis",
+  "synonyms": [
+    "Sansevieria cylindrica"
+  ],
+  "genus": "Dracaena",
+  "family": "Asparagaceae",
+  "growth_form": "succulent_shade",
+  "profile_id": "succulent_shade",
+  "common_names": {
+    "es": [
+      "Sansevieria cilíndrica"
+    ],
+    "en": [
+      "Cylindrical snake plant"
+    ],
+    "pt": [
+      "Lança-de-são-jorge"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "kroenleinia_grusonii",
+  "scientific_name": "Kroenleinia grusonii",
+  "synonyms": [
+    "Echinocactus grusonii"
+  ],
+  "genus": "Kroenleinia",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Asiento de suegra"
+    ],
+    "en": [
+      "Golden barrel cactus"
+    ],
+    "pt": [
+      "Cadeira-de-sogra"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

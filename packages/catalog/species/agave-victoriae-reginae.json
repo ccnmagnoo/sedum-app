@@ -1,0 +1,24 @@
+{
+  "id": "agave_victoriae_reginae",
+  "scientific_name": "Agave victoriae-reginae",
+  "synonyms": [],
+  "genus": "Agave",
+  "family": "Asparagaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Agave reina Victoria"
+    ],
+    "en": [
+      "Queen Victoria agave"
+    ],
+    "pt": [
+      "Agave-rainha-vitória"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

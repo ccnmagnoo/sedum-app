@@ -1,0 +1,24 @@
+{
+  "id": "echeveria_pulvinata",
+  "scientific_name": "Echeveria pulvinata",
+  "synonyms": [],
+  "genus": "Echeveria",
+  "family": "Crassulaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Echeveria de terciopelo"
+    ],
+    "en": [
+      "Plush plant"
+    ],
+    "pt": [
+      "Echevéria-veludo"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

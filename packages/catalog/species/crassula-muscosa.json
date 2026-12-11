@@ -1,0 +1,26 @@
+{
+  "id": "crassula_muscosa",
+  "scientific_name": "Crassula muscosa",
+  "synonyms": [
+    "Crassula lycopodioides"
+  ],
+  "genus": "Crassula",
+  "family": "Crassulaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Cordón de san José"
+    ],
+    "en": [
+      "Watch chain"
+    ],
+    "pt": [
+      "Crassula-musgo"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

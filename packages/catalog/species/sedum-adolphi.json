@@ -1,0 +1,24 @@
+{
+  "id": "sedum_adolphi",
+  "scientific_name": "Sedum adolphi",
+  "synonyms": [],
+  "genus": "Sedum",
+  "family": "Crassulaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Sedum dorado"
+    ],
+    "en": [
+      "Golden sedum"
+    ],
+    "pt": [
+      "Sedum-dourado"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

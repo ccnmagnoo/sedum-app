@@ -1,0 +1,24 @@
+{
+  "id": "cleistocactus_strausii",
+  "scientific_name": "Cleistocactus strausii",
+  "synonyms": [],
+  "genus": "Cleistocactus",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Antorcha de plata"
+    ],
+    "en": [
+      "Silver torch cactus"
+    ],
+    "pt": [
+      "Tocha-de-prata"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

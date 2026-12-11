@@ -1,0 +1,24 @@
+{
+  "id": "tradescantia_zebrina",
+  "scientific_name": "Tradescantia zebrina",
+  "synonyms": [],
+  "genus": "Tradescantia",
+  "family": "Commelinaceae",
+  "growth_form": "tropical_foliage",
+  "profile_id": "tropical_foliage",
+  "common_names": {
+    "es": [
+      "Amor de hombre"
+    ],
+    "en": [
+      "Inch plant"
+    ],
+    "pt": [
+      "Lambari"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

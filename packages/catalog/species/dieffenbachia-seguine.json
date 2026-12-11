@@ -1,0 +1,24 @@
+{
+  "id": "dieffenbachia_seguine",
+  "scientific_name": "Dieffenbachia seguine",
+  "synonyms": [],
+  "genus": "Dieffenbachia",
+  "family": "Araceae",
+  "growth_form": "tropical_foliage",
+  "profile_id": "tropical_foliage",
+  "common_names": {
+    "es": [
+      "Diefenbaquia"
+    ],
+    "en": [
+      "Dumb cane"
+    ],
+    "pt": [
+      "Comigo-ninguém-pode"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

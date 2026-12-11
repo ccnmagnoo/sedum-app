@@ -1,0 +1,24 @@
+{
+  "id": "nephrolepis_exaltata",
+  "scientific_name": "Nephrolepis exaltata",
+  "synonyms": [],
+  "genus": "Nephrolepis",
+  "family": "Nephrolepidaceae",
+  "growth_form": "fern_moist",
+  "profile_id": "fern_moist",
+  "common_names": {
+    "es": [
+      "Helecho de Boston"
+    ],
+    "en": [
+      "Boston fern"
+    ],
+    "pt": [
+      "Samambaia"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

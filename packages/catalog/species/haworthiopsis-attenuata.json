@@ -1,0 +1,26 @@
+{
+  "id": "haworthiopsis_attenuata",
+  "scientific_name": "Haworthiopsis attenuata",
+  "synonyms": [
+    "Haworthia attenuata"
+  ],
+  "genus": "Haworthiopsis",
+  "family": "Asphodelaceae",
+  "growth_form": "succulent_shade",
+  "profile_id": "succulent_shade",
+  "common_names": {
+    "es": [
+      "Haworthia cebra"
+    ],
+    "en": [
+      "Zebra haworthia"
+    ],
+    "pt": [
+      "Haworthia-zebra"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

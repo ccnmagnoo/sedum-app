@@ -1,0 +1,24 @@
+{
+  "id": "euphorbia_obesa",
+  "scientific_name": "Euphorbia obesa",
+  "synonyms": [],
+  "genus": "Euphorbia",
+  "family": "Euphorbiaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Euforbia pelota"
+    ],
+    "en": [
+      "Baseball plant"
+    ],
+    "pt": [
+      "Eufórbia-bola"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

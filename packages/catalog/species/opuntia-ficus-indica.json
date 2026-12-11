@@ -1,0 +1,25 @@
+{
+  "id": "opuntia_ficus_indica",
+  "scientific_name": "Opuntia ficus-indica",
+  "synonyms": [],
+  "genus": "Opuntia",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Nopal",
+      "Tuna"
+    ],
+    "en": [
+      "Prickly pear"
+    ],
+    "pt": [
+      "Figo-da-índia"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

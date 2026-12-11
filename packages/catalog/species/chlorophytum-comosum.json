@@ -1,0 +1,26 @@
+{
+  "id": "chlorophytum_comosum",
+  "scientific_name": "Chlorophytum comosum",
+  "synonyms": [],
+  "genus": "Chlorophytum",
+  "family": "Asparagaceae",
+  "growth_form": "tropical_foliage",
+  "profile_id": "tropical_foliage",
+  "common_names": {
+    "es": [
+      "Cinta",
+      "Malamadre"
+    ],
+    "en": [
+      "Spider plant"
+    ],
+    "pt": [
+      "Clorofito",
+      "Gravatinha"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

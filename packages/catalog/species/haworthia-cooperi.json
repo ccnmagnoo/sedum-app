@@ -1,0 +1,24 @@
+{
+  "id": "haworthia_cooperi",
+  "scientific_name": "Haworthia cooperi",
+  "synonyms": [],
+  "genus": "Haworthia",
+  "family": "Asphodelaceae",
+  "growth_form": "succulent_shade",
+  "profile_id": "succulent_shade",
+  "common_names": {
+    "es": [
+      "Haworthia cooperi"
+    ],
+    "en": [
+      "Cooper's haworthia"
+    ],
+    "pt": [
+      "Haworthia-cooperi"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

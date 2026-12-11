@@ -1,0 +1,24 @@
+{
+  "id": "lithops_lesliei",
+  "scientific_name": "Lithops lesliei",
+  "synonyms": [],
+  "genus": "Lithops",
+  "family": "Aizoaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Piedra viva"
+    ],
+    "en": [
+      "Living stones"
+    ],
+    "pt": [
+      "Pedra-viva"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

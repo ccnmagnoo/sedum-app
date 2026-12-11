@@ -1,0 +1,26 @@
+{
+  "id": "haworthiopsis_fasciata",
+  "scientific_name": "Haworthiopsis fasciata",
+  "synonyms": [
+    "Haworthia fasciata"
+  ],
+  "genus": "Haworthiopsis",
+  "family": "Asphodelaceae",
+  "growth_form": "succulent_shade",
+  "profile_id": "succulent_shade",
+  "common_names": {
+    "es": [
+      "Haworthia fasciata"
+    ],
+    "en": [
+      "Zebra plant"
+    ],
+    "pt": [
+      "Haworthia-fasciata"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

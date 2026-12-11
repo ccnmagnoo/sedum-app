@@ -1,0 +1,24 @@
+{
+  "id": "zamioculcas_zamiifolia",
+  "scientific_name": "Zamioculcas zamiifolia",
+  "synonyms": [],
+  "genus": "Zamioculcas",
+  "family": "Araceae",
+  "growth_form": "succulent_shade",
+  "profile_id": "succulent_shade",
+  "common_names": {
+    "es": [
+      "Zamioculca"
+    ],
+    "en": [
+      "ZZ plant"
+    ],
+    "pt": [
+      "Zamioculca"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

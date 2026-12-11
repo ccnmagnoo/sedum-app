@@ -1,0 +1,24 @@
+{
+  "id": "monstera_deliciosa",
+  "scientific_name": "Monstera deliciosa",
+  "synonyms": [],
+  "genus": "Monstera",
+  "family": "Araceae",
+  "growth_form": "tropical_foliage",
+  "profile_id": "tropical_foliage",
+  "common_names": {
+    "es": [
+      "Costilla de Adán"
+    ],
+    "en": [
+      "Swiss cheese plant"
+    ],
+    "pt": [
+      "Costela-de-adão"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

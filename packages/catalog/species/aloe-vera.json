@@ -1,0 +1,27 @@
+{
+  "id": "aloe_vera",
+  "scientific_name": "Aloe vera",
+  "synonyms": [
+    "Aloe barbadensis"
+  ],
+  "genus": "Aloe",
+  "family": "Asphodelaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Sábila",
+      "Aloe vera"
+    ],
+    "en": [
+      "Aloe vera"
+    ],
+    "pt": [
+      "Babosa"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

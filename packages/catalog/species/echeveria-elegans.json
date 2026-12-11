@@ -1,0 +1,26 @@
+{
+  "id": "echeveria_elegans",
+  "scientific_name": "Echeveria elegans",
+  "synonyms": [
+    "Echeveria albicans"
+  ],
+  "genus": "Echeveria",
+  "family": "Crassulaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Rosa de alabastro"
+    ],
+    "en": [
+      "Mexican snowball"
+    ],
+    "pt": [
+      "Echevéria-branca"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mammillaria_elongata",
+  "scientific_name": "Mammillaria elongata",
+  "synonyms": [],
+  "genus": "Mammillaria",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Dedos de dama"
+    ],
+    "en": [
+      "Ladyfinger cactus"
+    ],
+    "pt": [
+      "Cacto-dedo-de-moça"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "beaucarnea_recurvata",
+  "scientific_name": "Beaucarnea recurvata",
+  "synonyms": [
+    "Nolina recurvata"
+  ],
+  "genus": "Beaucarnea",
+  "family": "Asparagaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Pata de elefante"
+    ],
+    "en": [
+      "Ponytail palm"
+    ],
+    "pt": [
+      "Pata-de-elefante"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

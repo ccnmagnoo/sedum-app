@@ -1,0 +1,24 @@
+{
+  "id": "agave_attenuata",
+  "scientific_name": "Agave attenuata",
+  "synonyms": [],
+  "genus": "Agave",
+  "family": "Asparagaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Agave de cuello de cisne"
+    ],
+    "en": [
+      "Foxtail agave"
+    ],
+    "pt": [
+      "Agave-dragão"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

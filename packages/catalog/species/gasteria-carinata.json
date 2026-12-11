@@ -1,0 +1,24 @@
+{
+  "id": "gasteria_carinata",
+  "scientific_name": "Gasteria carinata",
+  "synonyms": [],
+  "genus": "Gasteria",
+  "family": "Asphodelaceae",
+  "growth_form": "succulent_shade",
+  "profile_id": "succulent_shade",
+  "common_names": {
+    "es": [
+      "Gasteria carinata"
+    ],
+    "en": [
+      "Gasteria carinata"
+    ],
+    "pt": [
+      "Gastéria-carinata"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

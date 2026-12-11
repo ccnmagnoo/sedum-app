@@ -1,0 +1,7 @@
+{
+  "succulent_rosette": { "kc": 0.33, "p": 0.8, "min_days": 5, "max_days": 28, "dormant_factor": 0.55, "fill_eff": 1.2, "tol_early": 1, "tol_late": 3, "prefer_late": true, "style": "soak_and_drain" },
+  "succulent_shade": { "kc": 0.3, "p": 0.75, "min_days": 7, "max_days": 28, "dormant_factor": 0.7, "fill_eff": 1.2, "tol_early": 1, "tol_late": 3, "prefer_late": true, "style": "soak_and_drain" },
+  "cactus": { "kc": 0.17, "p": 0.85, "min_days": 7, "max_days": 45, "dormant_factor": 0.4, "fill_eff": 1.2, "tol_early": 2, "tol_late": 7, "prefer_late": true, "style": "soak_and_drain" },
+  "tropical_foliage": { "kc": 0.7, "p": 0.4, "min_days": 3, "max_days": 14, "dormant_factor": 0.7, "fill_eff": 1.1, "tol_early": 1, "tol_late": 2, "prefer_late": false, "style": "moderate" },
+  "fern_moist": { "kc": 0.9, "p": 0.2, "min_days": 2, "max_days": 7, "dormant_factor": 0.8, "fill_eff": 1.0, "tol_early": 1, "tol_late": 0, "prefer_late": false, "style": "constant_moist" }
+}

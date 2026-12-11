@@ -1,0 +1,26 @@
+{
+  "id": "parodia_magnifica",
+  "scientific_name": "Parodia magnifica",
+  "synonyms": [
+    "Notocactus magnificus"
+  ],
+  "genus": "Parodia",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Parodia magnífica"
+    ],
+    "en": [
+      "Balloon cactus"
+    ],
+    "pt": [
+      "Paródia"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

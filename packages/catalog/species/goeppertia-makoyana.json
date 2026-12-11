@@ -1,0 +1,26 @@
+{
+  "id": "goeppertia_makoyana",
+  "scientific_name": "Goeppertia makoyana",
+  "synonyms": [
+    "Calathea makoyana"
+  ],
+  "genus": "Goeppertia",
+  "family": "Marantaceae",
+  "growth_form": "fern_moist",
+  "profile_id": "fern_moist",
+  "common_names": {
+    "es": [
+      "Calathea pavo real"
+    ],
+    "en": [
+      "Peacock plant"
+    ],
+    "pt": [
+      "Calateia-pavão"
+    ]
+  },
+  "light_pref": "low",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

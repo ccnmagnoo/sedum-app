@@ -1,0 +1,26 @@
+{
+  "id": "philodendron_hederaceum",
+  "scientific_name": "Philodendron hederaceum",
+  "synonyms": [
+    "Philodendron scandens"
+  ],
+  "genus": "Philodendron",
+  "family": "Araceae",
+  "growth_form": "tropical_foliage",
+  "profile_id": "tropical_foliage",
+  "common_names": {
+    "es": [
+      "Filodendro trepador"
+    ],
+    "en": [
+      "Heartleaf philodendron"
+    ],
+    "pt": [
+      "Filodendro-brasil"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

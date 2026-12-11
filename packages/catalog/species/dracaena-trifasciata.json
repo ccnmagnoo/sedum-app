@@ -1,0 +1,26 @@
+{
+  "id": "dracaena_trifasciata",
+  "scientific_name": "Dracaena trifasciata",
+  "synonyms": [
+    "Sansevieria trifasciata"
+  ],
+  "genus": "Dracaena",
+  "family": "Asparagaceae",
+  "growth_form": "succulent_shade",
+  "profile_id": "succulent_shade",
+  "common_names": {
+    "es": [
+      "Lengua de suegra"
+    ],
+    "en": [
+      "Snake plant"
+    ],
+    "pt": [
+      "Espada-de-são-jorge"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

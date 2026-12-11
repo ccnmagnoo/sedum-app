@@ -1,0 +1,26 @@
+{
+  "id": "curio_radicans",
+  "scientific_name": "Curio radicans",
+  "synonyms": [
+    "Senecio radicans"
+  ],
+  "genus": "Curio",
+  "family": "Asteraceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Collar de bananas"
+    ],
+    "en": [
+      "String of bananas"
+    ],
+    "pt": [
+      "Colar-de-bananas"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

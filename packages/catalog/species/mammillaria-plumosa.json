@@ -1,0 +1,24 @@
+{
+  "id": "mammillaria_plumosa",
+  "scientific_name": "Mammillaria plumosa",
+  "synonyms": [],
+  "genus": "Mammillaria",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Mammillaria pluma"
+    ],
+    "en": [
+      "Feather cactus"
+    ],
+    "pt": [
+      "Cacto-pluma"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

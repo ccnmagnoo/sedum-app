@@ -1,0 +1,24 @@
+{
+  "id": "sedum_morganianum",
+  "scientific_name": "Sedum morganianum",
+  "synonyms": [],
+  "genus": "Sedum",
+  "family": "Crassulaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Cola de burro"
+    ],
+    "en": [
+      "Burro's tail"
+    ],
+    "pt": [
+      "Rabo-de-burro"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

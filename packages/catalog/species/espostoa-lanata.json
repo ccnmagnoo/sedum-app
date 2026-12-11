@@ -1,0 +1,24 @@
+{
+  "id": "espostoa_lanata",
+  "scientific_name": "Espostoa lanata",
+  "synonyms": [],
+  "genus": "Espostoa",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Cactus viejo del Perú"
+    ],
+    "en": [
+      "Peruvian old man cactus"
+    ],
+    "pt": [
+      "Cacto-velho-peruano"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

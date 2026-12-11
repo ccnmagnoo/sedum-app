@@ -1,0 +1,27 @@
+{
+  "id": "crassula_ovata",
+  "scientific_name": "Crassula ovata",
+  "synonyms": [
+    "Crassula argentea",
+    "Crassula portulacea"
+  ],
+  "genus": "Crassula",
+  "family": "Crassulaceae",
+  "growth_form": "succulent_rosette",
+  "profile_id": "succulent_rosette",
+  "common_names": {
+    "es": [
+      "Árbol de jade"
+    ],
+    "en": [
+      "Jade plant"
+    ],
+    "pt": [
+      "Planta-jade"
+    ]
+  },
+  "light_pref": "bright",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

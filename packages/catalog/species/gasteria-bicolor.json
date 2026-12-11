@@ -1,0 +1,24 @@
+{
+  "id": "gasteria_bicolor",
+  "scientific_name": "Gasteria bicolor",
+  "synonyms": [],
+  "genus": "Gasteria",
+  "family": "Asphodelaceae",
+  "growth_form": "succulent_shade",
+  "profile_id": "succulent_shade",
+  "common_names": {
+    "es": [
+      "Lengua de abogado"
+    ],
+    "en": [
+      "Lawyer's tongue"
+    ],
+    "pt": [
+      "Língua-de-boi"
+    ]
+  },
+  "light_pref": "medium",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

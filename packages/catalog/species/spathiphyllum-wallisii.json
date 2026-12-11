@@ -1,0 +1,25 @@
+{
+  "id": "spathiphyllum_wallisii",
+  "scientific_name": "Spathiphyllum wallisii",
+  "synonyms": [],
+  "genus": "Spathiphyllum",
+  "family": "Araceae",
+  "growth_form": "tropical_foliage",
+  "profile_id": "tropical_foliage",
+  "common_names": {
+    "es": [
+      "Espatifilo",
+      "Cuna de Moisés"
+    ],
+    "en": [
+      "Peace lily"
+    ],
+    "pt": [
+      "Lírio-da-paz"
+    ]
+  },
+  "light_pref": "low",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

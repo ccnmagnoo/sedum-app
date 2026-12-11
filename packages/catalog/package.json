@@ -1,0 +1,22 @@
+{
+  "name": "@sedum/catalog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint --config ../../eslint.config.mjs src test scripts --ignore-pattern src/species.generated.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "validate": "tsx scripts/validate.ts",
+    "generate": "tsx scripts/generate-index.ts"
+  },
+  "dependencies": {
+    "@sedum/engine": "workspace:*",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "maranta_leuconeura",
+  "scientific_name": "Maranta leuconeura",
+  "synonyms": [],
+  "genus": "Maranta",
+  "family": "Marantaceae",
+  "growth_form": "fern_moist",
+  "profile_id": "fern_moist",
+  "common_names": {
+    "es": [
+      "Maranta",
+      "Planta de la oración"
+    ],
+    "en": [
+      "Prayer plant"
+    ],
+    "pt": [
+      "Maranta"
+    ]
+  },
+  "light_pref": "low",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "cereus_repandus",
+  "scientific_name": "Cereus repandus",
+  "synonyms": [
+    "Cereus peruvianus"
+  ],
+  "genus": "Cereus",
+  "family": "Cactaceae",
+  "growth_form": "cactus",
+  "profile_id": "cactus",
+  "common_names": {
+    "es": [
+      "Cactus del Perú"
+    ],
+    "en": [
+      "Peruvian apple cactus"
+    ],
+    "pt": [
+      "Mandacaru-de-jardim"
+    ]
+  },
+  "light_pref": "direct",
+  "review_status": "draft",
+  "reviewed_by": null,
+  "updated_at": "2026-12-11"
+}
