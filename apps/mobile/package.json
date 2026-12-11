@@ -47,10 +47,12 @@
     "@testing-library/react-native": "^14.1.1",
     "@types/jest": "^30.0.0",
     "@types/react": "~19.3.0",
+    "@types/sql.js": "^1.16.1",
     "babel-plugin-inline-import": "^3.0.0",
     "drizzle-kit": "^0.31.11",
     "eslint-config-expo": "~58.0.4",
     "jest-expo": "~58.0.16",
+    "sql.js": "^1",
     "typescript": "~6.0.3"
   },
   "scripts": {
