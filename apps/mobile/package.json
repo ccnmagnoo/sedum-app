@@ -1,0 +1,50 @@
+{
+  "name": "@sedum/mobile",
+  "version": "0.1.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@expo-google-fonts/dm-sans": "^0.4.2",
+    "@expo-google-fonts/fraunces": "^0.4.2",
+    "@sedum/engine": "workspace:*",
+    "@sedum/shared": "workspace:*",
+    "drizzle-orm": "^0.45.4",
+    "expo": "~58.1.2",
+    "expo-constants": "~58.0.16",
+    "expo-dev-client": "~58.0.22",
+    "expo-font": "~58.0.12",
+    "expo-linking": "~58.0.17",
+    "expo-localization": "~58.0.5",
+    "expo-router": "~58.0.35",
+    "expo-splash-screen": "~58.0.15",
+    "expo-sqlite": "~58.0.18",
+    "expo-status-bar": "~58.0.6",
+    "expo-symbols": "~58.0.5",
+    "expo-system-ui": "~58.0.7",
+    "i18next": "^27.2.12",
+    "react": "19.3.0",
+    "react-i18next": "^18.0.3",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "^14.1.1",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.3.0",
+    "babel-plugin-inline-import": "^3.0.0",
+    "drizzle-kit": "^0.31.11",
+    "eslint-config-expo": "~58.0.4",
+    "jest-expo": "~58.0.16",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "dev": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "db:generate": "drizzle-kit generate"
+  },
+  "private": true
+}

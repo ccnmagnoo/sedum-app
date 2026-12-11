@@ -1,0 +1,13 @@
+{
+  "title": "Ajustes",
+  "language": "Idioma",
+  "about": "Acerca de",
+  "version": "Versión {{value}}",
+  "disclaimer": "{{appName}} es una guía, no una garantía. Si dudas, revisa siempre el suelo con el dedo.",
+  "devGallery": "Galería de componentes (solo desarrollo)",
+  "languages": {
+    "es": "Español",
+    "en": "English",
+    "pt-BR": "Português (Brasil)"
+  }
+}

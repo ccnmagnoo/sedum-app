@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "tagline": "Sua rotina verde"
+  },
+  "tabs": {
+    "today": "Hoje",
+    "plants": "Minhas plantas",
+    "calendar": "Calendário",
+    "settings": "Ajustes"
+  },
+  "actions": {
+    "waterAll": "Regar todas",
+    "addPlant": "Adicionar planta"
+  },
+  "state": {
+    "dbError": "Não conseguimos abrir seus dados. Feche e abra o app de novo; suas plantas continuam salvas."
+  },
+  "gallery": {
+    "title": "Galeria de componentes",
+    "light": "Claro",
+    "dark": "Escuro",
+    "fontScale": "Escala de fonte {{value}}%",
+    "language": "Idioma: {{value}}",
+    "sampleCard": "Echeveria",
+    "sampleBody": "Próxima rega: quarta-feira"
+  }
+}

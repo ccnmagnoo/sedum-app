@@ -1,0 +1,59 @@
+{
+  "today": {
+    "greeting": "Bom dia",
+    "empty": "Hoje suas plantas descansam. Aproveite seu café.",
+    "round_one": "Rodada de hoje: {{count}} planta · ≈ {{ml}} ml",
+    "round_many": "Rodada de hoje: {{count}} plantas · ≈ {{ml}} ml",
+    "round_other": "Rodada de hoje: {{count}} plantas · ≈ {{ml}} ml",
+    "minutes_one": "≈ {{count}} min",
+    "minutes_many": "≈ {{count}} min",
+    "minutes_other": "≈ {{count}} min"
+  },
+  "calendar": {
+    "empty": "Quando você adicionar plantas, verá aqui as próximas regas."
+  },
+  "reminder": {
+    "WATER": "Regar",
+    "CHECK": "Confira a terra"
+  },
+  "checkHint": "Toque a terra: se estiver seca até a primeira junta do dedo, regue.",
+  "reserve": {
+    "high": "Reserva alta",
+    "medium": "Reserva média",
+    "low": "Reserva baixa"
+  },
+  "reason": {
+    "HOT_WEEK": "Esta semana vai fazer mais calor: a rega vem um pouco antes.",
+    "COLD_WEEK": "Esta semana vai esfriar: a rega espera um pouco mais.",
+    "RAIN_DELAY": "A chuva destes dias já deu água: a rega fica para depois.",
+    "DORMANT_SEASON": "No frio, a planta descansa e bebe menos.",
+    "TERRACOTTA_DRIES_FAST": "A terracota respira e seca mais rápido.",
+    "CALIBRATED_SLOWER": "Esta planta seca mais devagar do que o esperado.",
+    "CALIBRATED_FASTER": "Esta planta seca mais rápido do que o esperado.",
+    "MIN_INTERVAL": "Respeitamos um mínimo de dias entre as regas.",
+    "CHECK_SOIL_FIRST": "Antes de regar, confira a terra com o dedo.",
+    "NO_DRAINAGE_REDUCED": "Sem furo de drenagem: usamos metade da água.",
+    "GENERIC_PROFILE": "Perfil estimado para este tipo de planta.",
+    "ROUTINE_SHIFT": "Movida para se ajustar à sua rotina."
+  },
+  "units": {
+    "spray_push_one": "{{count}} borrifada",
+    "spray_push_many": "{{count}} borrifadas",
+    "spray_push_other": "{{count}} borrifadas",
+    "teaspoon_one": "{{count}} colher de chá",
+    "teaspoon_many": "{{count}} colheres de chá",
+    "teaspoon_other": "{{count}} colheres de chá",
+    "tablespoon_one": "{{count}} colher de sopa",
+    "tablespoon_many": "{{count}} colheres de sopa",
+    "tablespoon_other": "{{count}} colheres de sopa",
+    "espresso_cup_one": "{{count}} xícara de café",
+    "espresso_cup_many": "{{count}} xícaras de café",
+    "espresso_cup_other": "{{count}} xícaras de café",
+    "glass_one": "{{count}} copo",
+    "glass_many": "{{count}} copos",
+    "glass_other": "{{count}} copos",
+    "cup_one": "{{count}} xícara",
+    "cup_many": "{{count}} xícaras",
+    "cup_other": "{{count}} xícaras"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "today": {
+    "greeting": "Good morning",
+    "empty": "Your plants are resting today. Enjoy your coffee.",
+    "round_one": "Today's round: {{count}} plant · ≈ {{ml}} ml",
+    "round_other": "Today's round: {{count}} plants · ≈ {{ml}} ml",
+    "minutes_one": "≈ {{count}} min",
+    "minutes_other": "≈ {{count}} min"
+  },
+  "calendar": {
+    "empty": "Once you add plants, you'll see their upcoming waterings here."
+  },
+  "reminder": {
+    "WATER": "Water",
+    "CHECK": "Check the soil"
+  },
+  "checkHint": "Touch the soil: if it's dry down to your first knuckle, water.",
+  "reserve": {
+    "high": "Plenty of water",
+    "medium": "Some water left",
+    "low": "Running low"
+  },
+  "reason": {
+    "HOT_WEEK": "It'll be warmer this week, so watering comes a bit earlier.",
+    "COLD_WEEK": "It'll be cooler this week, so watering waits a little longer.",
+    "RAIN_DELAY": "Recent rain gave it water, so watering waits.",
+    "DORMANT_SEASON": "In cool weather the plant rests and drinks less.",
+    "TERRACOTTA_DRIES_FAST": "Terracotta breathes and dries out faster.",
+    "CALIBRATED_SLOWER": "This plant dries out more slowly than expected.",
+    "CALIBRATED_FASTER": "This plant dries out faster than expected.",
+    "MIN_INTERVAL": "We keep a minimum number of days between waterings.",
+    "CHECK_SOIL_FIRST": "Before watering, check the soil with your finger.",
+    "NO_DRAINAGE_REDUCED": "No drainage hole, so we use half the water.",
+    "GENERIC_PROFILE": "Estimated profile for this kind of plant.",
+    "ROUTINE_SHIFT": "Moved to fit your routine."
+  },
+  "units": {
+    "spray_push_one": "{{count}} spray",
+    "spray_push_other": "{{count}} sprays",
+    "teaspoon_one": "{{count}} teaspoon",
+    "teaspoon_other": "{{count}} teaspoons",
+    "tablespoon_one": "{{count}} tablespoon",
+    "tablespoon_other": "{{count}} tablespoons",
+    "espresso_cup_one": "{{count}} espresso cup",
+    "espresso_cup_other": "{{count}} espresso cups",
+    "glass_one": "{{count}} glass",
+    "glass_other": "{{count}} glasses",
+    "cup_one": "{{count}} cup",
+    "cup_other": "{{count}} cups"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Settings",
+  "language": "Language",
+  "about": "About",
+  "version": "Version {{value}}",
+  "disclaimer": "{{appName}} is a guide, not a guarantee. When in doubt, check the soil with your finger.",
+  "devGallery": "Component gallery (development only)",
+  "languages": {
+    "es": "Español",
+    "en": "English",
+    "pt-BR": "Português (Brasil)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "tagline": "Your green routine"
+  },
+  "tabs": {
+    "today": "Today",
+    "plants": "My plants",
+    "calendar": "Calendar",
+    "settings": "Settings"
+  },
+  "actions": {
+    "waterAll": "Water all",
+    "addPlant": "Add plant"
+  },
+  "state": {
+    "dbError": "We couldn't open your data. Close and reopen the app; your plants are still saved."
+  },
+  "gallery": {
+    "title": "Component gallery",
+    "light": "Light",
+    "dark": "Dark",
+    "fontScale": "Font scale {{value}}%",
+    "language": "Language: {{value}}",
+    "sampleCard": "Echeveria",
+    "sampleBody": "Next watering: Wednesday"
+  }
+}
