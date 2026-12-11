@@ -2,5 +2,114 @@
   "empty": {
     "title": "Your green corner starts here",
     "body": "Add your first plant and we'll tell you when and how much to water it."
+  },
+  "untitled": "Plant",
+  "estimated": "Estimated profile",
+  "nextOn": "Next watering: {{date}}",
+  "add": {
+    "title": "Add plant",
+    "photoTitle": "A photo of your plant",
+    "photoBody": "Optional. It stays on this device.",
+    "speciesTitle": "What plant is it?",
+    "searchPlaceholder": "Search by name",
+    "noResults": "No matches. Try another name or choose a type.",
+    "unknown": "I don't know what it is",
+    "unknownTitle": "Which looks most like it?",
+    "potTitle": "Pot size",
+    "potCaption": "{{diameter}} × {{height}}",
+    "lastTitle": "When did you last water it?",
+    "spaceTitle": "Where is it?",
+    "newSpace": "New space",
+    "spaceName": "Space name",
+    "nameLabel": "Name (optional)",
+    "finish": "Add plant"
+  },
+  "last": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "fewDays": "A few days ago",
+    "unknown": "I don't remember"
+  },
+  "growth": {
+    "succulent_rosette": "Rosette succulent",
+    "cactus": "Cactus",
+    "succulent_shade": "Shade succulent",
+    "tropical_foliage": "Tropical foliage",
+    "fern_moist": "Fern or moisture lover"
+  },
+  "detail": {
+    "dose": "Dose",
+    "soakGuide": "Water until a little comes out of the drainage hole ({{volume}}).",
+    "noDrainage": "This pot has no drainage hole: we use half the water. Pour slowly.",
+    "history": "History",
+    "historyEmpty": "No waterings recorded yet.",
+    "registerTitle": "Record a watering",
+    "amount": "How much?",
+    "otherDay": "Another day",
+    "fineTuneTitle": "Fine-tune care",
+    "fineTuneBody": "Each detail makes the plan more precise: pot, light and substrate matter most.",
+    "archiveTitle": "Archive this plant?",
+    "archiveBody": "It will disappear from your lists, but its history is kept."
+  },
+  "event": {
+    "water": "Watered",
+    "skip": "Postponed",
+    "check": "Soil checked"
+  },
+  "amount": {
+    "little": "A little",
+    "normal": "Normal",
+    "lot": "A lot"
+  },
+  "field": {
+    "name": "Name",
+    "space": "Space",
+    "pot": "Pot",
+    "material": "Material",
+    "drainage": "Drainage hole",
+    "substrate": "Substrate",
+    "stage": "Age",
+    "size": "Size for its pot",
+    "place": "Indoors or outdoors",
+    "light": "Light",
+    "rain": "Rain reaches it"
+  },
+  "material": {
+    "plastic": "Plastic",
+    "terracotta": "Terracotta",
+    "glazed": "Glazed ceramic",
+    "concrete": "Concrete"
+  },
+  "substrate": {
+    "cactus_mix": "Cactus mix",
+    "standard_mix": "Universal",
+    "unknown": "I don't know"
+  },
+  "stage": {
+    "seedling": "Cutting or seedling",
+    "young": "Young",
+    "mature": "Adult"
+  },
+  "size": {
+    "small": "Small",
+    "balanced": "Balanced",
+    "large": "Large and tight"
+  },
+  "place": {
+    "indoor": "Indoors",
+    "outdoor": "Outdoors"
+  },
+  "light": {
+    "low": "Low",
+    "medium": "Medium",
+    "bright": "Bright",
+    "direct": "Direct sun",
+    "shade": "Shade",
+    "part_sun": "Part sun",
+    "full_sun": "Full sun"
+  },
+  "yesNo": {
+    "yes": "Yes",
+    "no": "No"
   }
 }

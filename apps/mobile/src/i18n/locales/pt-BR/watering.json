@@ -1,16 +1,27 @@
 {
   "today": {
-    "greeting": "Bom dia",
     "empty": "Hoje suas plantas descansam. Aproveite seu café.",
     "round_one": "Rodada de hoje: {{count}} planta · ≈ {{ml}} ml",
     "round_many": "Rodada de hoje: {{count}} plantas · ≈ {{ml}} ml",
     "round_other": "Rodada de hoje: {{count}} plantas · ≈ {{ml}} ml",
     "minutes_one": "≈ {{count}} min",
     "minutes_many": "≈ {{count}} min",
-    "minutes_other": "≈ {{count}} min"
+    "minutes_other": "≈ {{count}} min",
+    "waiting": "Esta planta estava esperando por você. Uma rega leve e pronto.",
+    "upcoming": "Próximos dias",
+    "upcomingDay_one": "{{day}} · {{count}} planta",
+    "upcomingDay_many": "{{day}} · {{count}} plantas",
+    "upcomingDay_other": "{{day}} · {{count}} plantas",
+    "wetSheetTitle": "Alguma ainda estava úmida?",
+    "wetSheetBody": "Toque nas que estavam com o solo úmido: vamos verificá-las de novo em 2 dias.",
+    "totalMeasure": "≈ {{measure}}"
   },
   "calendar": {
-    "empty": "Quando você adicionar plantas, verá aqui as próximas regas."
+    "empty": "Quando você adicionar plantas, verá aqui as próximas regas.",
+    "dayTotal_one": "{{count}} planta · ≈ {{ml}} ml",
+    "dayTotal_many": "{{count}} plantas · ≈ {{ml}} ml",
+    "dayTotal_other": "{{count}} plantas · ≈ {{ml}} ml",
+    "nothing": "Nada para regar neste dia."
   },
   "reminder": {
     "WATER": "Regar",
@@ -37,23 +48,27 @@
     "ROUTINE_SHIFT": "Movida para se ajustar à sua rotina."
   },
   "units": {
-    "spray_push_one": "{{count}} borrifada",
-    "spray_push_many": "{{count}} borrifadas",
-    "spray_push_other": "{{count}} borrifadas",
-    "teaspoon_one": "{{count}} colher de chá",
-    "teaspoon_many": "{{count}} colheres de chá",
-    "teaspoon_other": "{{count}} colheres de chá",
-    "tablespoon_one": "{{count}} colher de sopa",
-    "tablespoon_many": "{{count}} colheres de sopa",
-    "tablespoon_other": "{{count}} colheres de sopa",
-    "espresso_cup_one": "{{count}} xícara de café",
-    "espresso_cup_many": "{{count}} xícaras de café",
-    "espresso_cup_other": "{{count}} xícaras de café",
-    "glass_one": "{{count}} copo",
-    "glass_many": "{{count}} copos",
-    "glass_other": "{{count}} copos",
-    "cup_one": "{{count}} xícara",
-    "cup_many": "{{count}} xícaras",
-    "cup_other": "{{count}} xícaras"
+    "spray_push_one": "{{amount}} borrifada",
+    "spray_push_many": "{{amount}} borrifadas",
+    "spray_push_other": "{{amount}} borrifadas",
+    "teaspoon_one": "{{amount}} colher de chá",
+    "teaspoon_many": "{{amount}} colheres de chá",
+    "teaspoon_other": "{{amount}} colheres de chá",
+    "tablespoon_one": "{{amount}} colher de sopa",
+    "tablespoon_many": "{{amount}} colheres de sopa",
+    "tablespoon_other": "{{amount}} colheres de sopa",
+    "espresso_cup_one": "{{amount}} xícara de café",
+    "espresso_cup_many": "{{amount}} xícaras de café",
+    "espresso_cup_other": "{{amount}} xícaras de café",
+    "glass_one": "{{amount}} copo",
+    "glass_many": "{{amount}} copos",
+    "glass_other": "{{amount}} copos",
+    "cup_one": "{{amount}} xícara",
+    "cup_many": "{{amount}} xícaras",
+    "cup_other": "{{amount}} xícaras"
+  },
+  "volume": {
+    "ml": "≈ {{value}} ml",
+    "floz": "≈ {{value}} fl oz"
   }
 }

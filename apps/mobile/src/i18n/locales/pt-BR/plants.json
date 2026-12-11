@@ -2,5 +2,114 @@
   "empty": {
     "title": "Seu cantinho verde começa aqui",
     "body": "Adicione sua primeira planta e diremos quando e quanto regar."
+  },
+  "untitled": "Planta",
+  "estimated": "Perfil estimado",
+  "nextOn": "Próxima rega: {{date}}",
+  "add": {
+    "title": "Adicionar planta",
+    "photoTitle": "Uma foto da sua planta",
+    "photoBody": "Opcional. Fica somente neste dispositivo.",
+    "speciesTitle": "Que planta é?",
+    "searchPlaceholder": "Buscar pelo nome",
+    "noResults": "Nenhum resultado. Tente outro nome ou escolha um tipo.",
+    "unknown": "Não sei qual é",
+    "unknownTitle": "Com qual ela mais se parece?",
+    "potTitle": "Tamanho do vaso",
+    "potCaption": "{{diameter}} × {{height}}",
+    "lastTitle": "Quando você regou?",
+    "spaceTitle": "Onde ela fica?",
+    "newSpace": "Novo espaço",
+    "spaceName": "Nome do espaço",
+    "nameLabel": "Nome (opcional)",
+    "finish": "Adicionar planta"
+  },
+  "last": {
+    "today": "Hoje",
+    "yesterday": "Ontem",
+    "fewDays": "Há alguns dias",
+    "unknown": "Não lembro"
+  },
+  "growth": {
+    "succulent_rosette": "Suculenta de roseta",
+    "cactus": "Cacto",
+    "succulent_shade": "Suculenta de sombra",
+    "tropical_foliage": "Folhagem tropical",
+    "fern_moist": "Samambaia ou de solo úmido"
+  },
+  "detail": {
+    "dose": "Dose",
+    "soakGuide": "Regue até sair um pouco de água pelo furo de drenagem ({{volume}}).",
+    "noDrainage": "Este vaso não tem furo de drenagem: usamos metade da água. Despeje devagar.",
+    "history": "Histórico",
+    "historyEmpty": "Ainda não há regas registradas.",
+    "registerTitle": "Registrar uma rega",
+    "amount": "Quanto?",
+    "otherDay": "Outro dia",
+    "fineTuneTitle": "Ajuste o cuidado",
+    "fineTuneBody": "Cada informação deixa o plano mais preciso: vaso, luz e substrato são os que mais importam.",
+    "archiveTitle": "Arquivar esta planta?",
+    "archiveBody": "Ela deixa de aparecer nas suas listas, mas o histórico é mantido."
+  },
+  "event": {
+    "water": "Regada",
+    "skip": "Adiada",
+    "check": "Solo verificado"
+  },
+  "amount": {
+    "little": "Pouco",
+    "normal": "Normal",
+    "lot": "Muito"
+  },
+  "field": {
+    "name": "Nome",
+    "space": "Espaço",
+    "pot": "Vaso",
+    "material": "Material",
+    "drainage": "Furo de drenagem",
+    "substrate": "Substrato",
+    "stage": "Idade",
+    "size": "Tamanho para o vaso",
+    "place": "Interior ou exterior",
+    "light": "Luz",
+    "rain": "Recebe chuva"
+  },
+  "material": {
+    "plastic": "Plástico",
+    "terracotta": "Terracota",
+    "glazed": "Cerâmica esmaltada",
+    "concrete": "Cimento"
+  },
+  "substrate": {
+    "cactus_mix": "Substrato para cactos",
+    "standard_mix": "Universal",
+    "unknown": "Não sei"
+  },
+  "stage": {
+    "seedling": "Muda ou estaca",
+    "young": "Jovem",
+    "mature": "Adulta"
+  },
+  "size": {
+    "small": "Pequena",
+    "balanced": "Equilibrada",
+    "large": "Grande e apertada"
+  },
+  "place": {
+    "indoor": "Interior",
+    "outdoor": "Exterior"
+  },
+  "light": {
+    "low": "Pouca",
+    "medium": "Média",
+    "bright": "Muita",
+    "direct": "Sol direto",
+    "shade": "Sombra",
+    "part_sun": "Meia-sombra",
+    "full_sun": "Sol pleno"
+  },
+  "yesNo": {
+    "yes": "Sim",
+    "no": "Não"
   }
 }

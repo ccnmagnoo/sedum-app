@@ -1,4 +1,4 @@
-import { makePlant } from '@/test-utils/plants';
+import { makeContext, makePlant } from '@/test-utils/plants';
 import { seqId, testDb } from '@/test-utils/db';
 import type { Db } from './db';
 import { correctToStillWet, eventsFor, history, recordSnooze, recordWatering } from './eventsRepo';
@@ -8,7 +8,6 @@ import { addPhoto, archivePlant, coverPhotos, createPlant, getPlant, listActiveP
 import { loadSettings, saveSetting } from './settingsRepo';
 import { createSpace, deleteSpace, listSpaces, renameSpace, reorderSpaces } from './spacesRepo';
 import { planForPlant } from '@/features/watering/domain/plan';
-import { makeContext } from '@/test-utils/plants';
 
 let db: Db;
 beforeEach(async () => {

@@ -1,11 +1,12 @@
 import { space } from '@sedum/shared/theme';
 import type { ColorScheme } from '@sedum/shared/theme';
-import { friendlyMeasure, REASON_CODES, reserveFraction, reserveLevel, roundSummary } from '@sedum/engine';
+import { REASON_CODES, reserveFraction, reserveLevel, roundSummary } from '@sedum/engine';
 import { Redirect } from 'expo-router';
 import { useMemo } from 'react';
 import { I18nextProvider, useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
-import { Button, Card, EmptyState, ReminderBadge, Screen, Text } from '@/components';
+import { Banner, Button, Card, ChoiceChips, EmptyState, ListItem, PlantPhoto, PlantRow, PotGauge, ReminderBadge, Screen, SectionHeader, Text, TextField } from '@/components';
+import { measureText, volumeText, type Translate } from '@/features/watering/ui/format';
 import i18n from '@/i18n';
 import { SUPPORTED_LANGUAGES, type Language } from '@/i18n/languages';
 import { ThemeProvider, useTheme } from '@/theme/ThemeProvider';
@@ -15,9 +16,11 @@ const FONT_SCALES = [1, 1.5, 2];
 
 /** Every component used in a screen, in light/dark × 3 font scales × 3 languages (REQ-UX-08). Dev builds only. */
 function Specimen() {
-  const { t } = useTranslation(['common', 'watering']);
+  const { t, i18n: inst } = useTranslation(['common', 'watering', 'plants']);
+  const tx = t as unknown as Translate;
   const { colors } = useTheme();
-  const m = friendlyMeasure(150);
+  const measure = measureText(tx, 150);
+  const volume = volumeText(tx, 150, 'metric', inst.language);
   const round = roundSummary([68, 230, 90]);
   const single = roundSummary([68]);
   const level = reserveLevel(reserveFraction(3.6, 7.2));
@@ -27,7 +30,8 @@ function Specimen() {
       <Card>
         <Text variant="headline">{t('common:gallery.sampleCard')}</Text>
         <Text color="inkMuted">{t('common:gallery.sampleBody')}</Text>
-        <Text tabular>{m ? `≈ 150 ml · ${t(`watering:units.${m.unit}`, { count: m.count })}` : '≈ 150 ml'}</Text>
+        <Text tabular>{[measure, volume].filter(Boolean).join(' · ')}</Text>
+        <Text tabular>{[measureText(tx, 25), measureText(tx, 400)].filter(Boolean).join(' · ')}</Text>
         <ReminderBadge reminder="WATER" />
         <ReminderBadge reminder="CHECK" />
         <Text variant="caption" color="inkMuted">
@@ -43,6 +47,36 @@ function Specimen() {
       <Text tabular>{t('watering:today.round', { count: single.plants, ml: single.totalMl })}</Text>
       <Text>{t(`watering:reserve.${level}`)}</Text>
       <Text variant="callout">{t('watering:checkHint')}</Text>
+      <SectionHeader title={t('watering:today.upcoming')} trailing={t('watering:calendar.dayTotal', { count: 2, ml: 180 })} />
+      <PlantRow
+        name={t('common:gallery.sampleCard')}
+        photo={null}
+        primary={[measure, volume].filter(Boolean).join(' · ')}
+        secondary={t('watering:today.waiting')}
+        accessibilityLabel={t('common:gallery.sampleCard')}
+        onOpen={() => undefined}
+        action={{ label: t('common:actions.watered'), doneLabel: '✓', onPress: () => undefined }}
+      />
+      <PlantPhoto uri={null} variant="hero" label={t('common:gallery.sampleCard')} />
+      <PotGauge reserve={0.9} />
+      <PotGauge reserve={0.5} />
+      <PotGauge reserve={0.1} />
+      <ChoiceChips
+        label={t('plants:field.material')}
+        selected="terracotta"
+        onSelect={() => undefined}
+        choices={(['plastic', 'terracotta', 'glazed'] as const).map((v) => ({ value: v, label: t(`plants:material.${v}`) }))}
+      />
+      <ChoiceChips
+        label={t('common:onboarding.climateTitle')}
+        layoutKind="stack"
+        selected="mediterranean"
+        onSelect={() => undefined}
+        choices={(['tropical', 'mediterranean'] as const).map((z) => ({ value: z, label: t(`common:climate.${z}`), hint: t(`common:climate.${z}Hint`) }))}
+      />
+      <ListItem label={t('plants:field.pot')} value="M" onPress={() => undefined} />
+      <TextField label={t('plants:add.nameLabel')} placeholder={t('plants:add.searchPlaceholder')} />
+      <Banner body={t('common:state.notificationsOff')} action={{ label: t('common:actions.turnOn'), onPress: () => undefined }} />
       <EmptyState body={t('watering:today.empty')} />
       <Button label={t('common:actions.waterAll')} onPress={() => undefined} />
       <Button kind="secondary" label={t('common:actions.addPlant')} onPress={() => undefined} />

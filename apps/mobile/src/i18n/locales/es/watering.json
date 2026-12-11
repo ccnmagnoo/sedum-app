@@ -1,16 +1,27 @@
 {
   "today": {
-    "greeting": "Buenos días",
     "empty": "Hoy tus plantas descansan. Disfruta tu café.",
     "round_one": "Ronda de hoy: {{count}} planta · ≈ {{ml}} ml",
     "round_many": "Ronda de hoy: {{count}} plantas · ≈ {{ml}} ml",
     "round_other": "Ronda de hoy: {{count}} plantas · ≈ {{ml}} ml",
     "minutes_one": "≈ {{count}} min",
     "minutes_many": "≈ {{count}} min",
-    "minutes_other": "≈ {{count}} min"
+    "minutes_other": "≈ {{count}} min",
+    "waiting": "Esta planta te estaba esperando. Un riego ligero y listo.",
+    "upcoming": "Próximos días",
+    "upcomingDay_one": "{{day}} · {{count}} planta",
+    "upcomingDay_many": "{{day}} · {{count}} plantas",
+    "upcomingDay_other": "{{day}} · {{count}} plantas",
+    "wetSheetTitle": "¿Alguna estaba aún húmeda?",
+    "wetSheetBody": "Toca las que tenían el suelo húmedo: las revisaremos de nuevo en 2 días.",
+    "totalMeasure": "≈ {{measure}}"
   },
   "calendar": {
-    "empty": "Cuando agregues plantas, aquí verás sus próximos riegos."
+    "empty": "Cuando agregues plantas, aquí verás sus próximos riegos.",
+    "dayTotal_one": "{{count}} planta · ≈ {{ml}} ml",
+    "dayTotal_many": "{{count}} plantas · ≈ {{ml}} ml",
+    "dayTotal_other": "{{count}} plantas · ≈ {{ml}} ml",
+    "nothing": "Nada que regar este día."
   },
   "reminder": {
     "WATER": "Regar",
@@ -37,23 +48,27 @@
     "ROUTINE_SHIFT": "Movido para ajustarse a tu rutina."
   },
   "units": {
-    "spray_push_one": "{{count}} pulverización",
-    "spray_push_many": "{{count}} pulverizaciones",
-    "spray_push_other": "{{count}} pulverizaciones",
-    "teaspoon_one": "{{count}} cucharadita",
-    "teaspoon_many": "{{count}} cucharaditas",
-    "teaspoon_other": "{{count}} cucharaditas",
-    "tablespoon_one": "{{count}} cucharada",
-    "tablespoon_many": "{{count}} cucharadas",
-    "tablespoon_other": "{{count}} cucharadas",
-    "espresso_cup_one": "{{count}} tacita de café",
-    "espresso_cup_many": "{{count}} tacitas de café",
-    "espresso_cup_other": "{{count}} tacitas de café",
-    "glass_one": "{{count}} vaso",
-    "glass_many": "{{count}} vasos",
-    "glass_other": "{{count}} vasos",
-    "cup_one": "{{count}} taza",
-    "cup_many": "{{count}} tazas",
-    "cup_other": "{{count}} tazas"
+    "spray_push_one": "{{amount}} pulverización",
+    "spray_push_many": "{{amount}} pulverizaciones",
+    "spray_push_other": "{{amount}} pulverizaciones",
+    "teaspoon_one": "{{amount}} cucharadita",
+    "teaspoon_many": "{{amount}} cucharaditas",
+    "teaspoon_other": "{{amount}} cucharaditas",
+    "tablespoon_one": "{{amount}} cucharada",
+    "tablespoon_many": "{{amount}} cucharadas",
+    "tablespoon_other": "{{amount}} cucharadas",
+    "espresso_cup_one": "{{amount}} tacita de café",
+    "espresso_cup_many": "{{amount}} tacitas de café",
+    "espresso_cup_other": "{{amount}} tacitas de café",
+    "glass_one": "{{amount}} vaso",
+    "glass_many": "{{amount}} vasos",
+    "glass_other": "{{amount}} vasos",
+    "cup_one": "{{amount}} taza",
+    "cup_many": "{{amount}} tazas",
+    "cup_other": "{{amount}} tazas"
+  },
+  "volume": {
+    "ml": "≈ {{value}} ml",
+    "floz": "≈ {{value}} fl oz"
   }
 }

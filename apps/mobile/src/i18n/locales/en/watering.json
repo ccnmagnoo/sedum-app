@@ -1,14 +1,23 @@
 {
   "today": {
-    "greeting": "Good morning",
     "empty": "Your plants are resting today. Enjoy your coffee.",
     "round_one": "Today's round: {{count}} plant · ≈ {{ml}} ml",
     "round_other": "Today's round: {{count}} plants · ≈ {{ml}} ml",
     "minutes_one": "≈ {{count}} min",
-    "minutes_other": "≈ {{count}} min"
+    "minutes_other": "≈ {{count}} min",
+    "waiting": "This plant was waiting for you. A light watering and done.",
+    "upcoming": "Coming up",
+    "upcomingDay_one": "{{day}} · {{count}} plant",
+    "upcomingDay_other": "{{day}} · {{count}} plants",
+    "wetSheetTitle": "Was any still moist?",
+    "wetSheetBody": "Tap the ones whose soil was still moist: we will check them again in 2 days.",
+    "totalMeasure": "≈ {{measure}}"
   },
   "calendar": {
-    "empty": "Once you add plants, you'll see their upcoming waterings here."
+    "empty": "Once you add plants, you'll see their upcoming waterings here.",
+    "dayTotal_one": "{{count}} plant · ≈ {{ml}} ml",
+    "dayTotal_other": "{{count}} plants · ≈ {{ml}} ml",
+    "nothing": "Nothing to water this day."
   },
   "reminder": {
     "WATER": "Water",
@@ -35,17 +44,21 @@
     "ROUTINE_SHIFT": "Moved to fit your routine."
   },
   "units": {
-    "spray_push_one": "{{count}} spray",
-    "spray_push_other": "{{count}} sprays",
-    "teaspoon_one": "{{count}} teaspoon",
-    "teaspoon_other": "{{count}} teaspoons",
-    "tablespoon_one": "{{count}} tablespoon",
-    "tablespoon_other": "{{count}} tablespoons",
-    "espresso_cup_one": "{{count}} espresso cup",
-    "espresso_cup_other": "{{count}} espresso cups",
-    "glass_one": "{{count}} glass",
-    "glass_other": "{{count}} glasses",
-    "cup_one": "{{count}} cup",
-    "cup_other": "{{count}} cups"
+    "spray_push_one": "{{amount}} spray",
+    "spray_push_other": "{{amount}} sprays",
+    "teaspoon_one": "{{amount}} teaspoon",
+    "teaspoon_other": "{{amount}} teaspoons",
+    "tablespoon_one": "{{amount}} tablespoon",
+    "tablespoon_other": "{{amount}} tablespoons",
+    "espresso_cup_one": "{{amount}} espresso cup",
+    "espresso_cup_other": "{{amount}} espresso cups",
+    "glass_one": "{{amount}} glass",
+    "glass_other": "{{amount}} glasses",
+    "cup_one": "{{amount}} cup",
+    "cup_other": "{{amount}} cups"
+  },
+  "volume": {
+    "ml": "≈ {{value}} ml",
+    "floz": "≈ {{value}} fl oz"
   }
 }

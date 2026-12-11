@@ -10,10 +10,31 @@
   },
   "actions": {
     "waterAll": "Regar todas",
-    "addPlant": "Adicionar planta"
+    "addPlant": "Adicionar planta",
+    "watered": "Regada",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "done": "Pronto",
+    "next": "Próximo",
+    "skip": "Pular",
+    "edit": "Editar",
+    "rename": "Renomear",
+    "delete": "Excluir",
+    "takePhoto": "Tirar foto",
+    "choosePhoto": "Escolher da galeria",
+    "postpone": "Adiar 1 dia",
+    "stillWet": "Ainda úmida, verificar em 2 dias",
+    "archive": "Arquivar planta",
+    "allow": "Ativar lembretes",
+    "notNow": "Agora não",
+    "turnOn": "Ativar"
   },
   "state": {
-    "dbError": "Não conseguimos abrir seus dados. Feche e abra o app de novo; suas plantas continuam salvas."
+    "dbError": "Não conseguimos abrir seus dados. Feche e abra o app de novo; suas plantas continuam salvas.",
+    "notificationsOff": "Os lembretes estão desativados. Ative para receber um resumo por dia.",
+    "noSpace": "Sem espaço",
+    "photoError": "Não conseguimos salvar a foto. Sua planta foi salva sem ela.",
+    "saveError": "Não conseguimos salvar essa alteração. Tente de novo."
   },
   "gallery": {
     "title": "Galeria de componentes",
@@ -23,5 +44,62 @@
     "language": "Idioma: {{value}}",
     "sampleCard": "Echeveria",
     "sampleBody": "Próxima rega: quarta-feira"
+  },
+  "greeting": {
+    "morning": "Bom dia",
+    "afternoon": "Boa tarde",
+    "evening": "Boa noite"
+  },
+  "dates": {
+    "today": "Hoje",
+    "tomorrow": "Amanhã",
+    "yesterday": "Ontem"
+  },
+  "notifications": {
+    "channel": "Resumo diário",
+    "title": "Rodada de hoje",
+    "body_one": "Hora de regar: {{names}} · ≈ {{ml}} ml",
+    "body_many": "Hora de regar: {{names}} · ≈ {{ml}} ml",
+    "body_other": "Hora de regar: {{names}} · ≈ {{ml}} ml",
+    "bodyMore_one": "Hora de regar: {{names}} e mais {{count}} · ≈ {{ml}} ml",
+    "bodyMore_many": "Hora de regar: {{names}} e mais {{count}} · ≈ {{ml}} ml",
+    "bodyMore_other": "Hora de regar: {{names}} e mais {{count}} · ≈ {{ml}} ml",
+    "check": "Verifique o solo de {{names}}",
+    "checkMore_one": "Verifique o solo de {{names}} e mais {{count}}",
+    "checkMore_many": "Verifique o solo de {{names}} e mais {{count}}",
+    "checkMore_other": "Verifique o solo de {{names}} e mais {{count}}",
+    "actionWatered": "Regada ✓",
+    "actionStillWet": "Ainda úmida (+2 dias)",
+    "actionPostpone": "Adiar 1 dia"
+  },
+  "onboarding": {
+    "welcomeBody": "Dizemos quando e quanto regar cada planta, com medidas caseiras e sem adivinhação.",
+    "start": "Começar",
+    "languageTitle": "Idioma",
+    "notificationsTitle": "Um lembrete por dia",
+    "notificationsBody": "Um único resumo no horário que você escolher, nunca no seu horário de descanso. Dá para mudar em Ajustes.",
+    "climateTitle": "Onde suas plantas vivem?",
+    "climateBody": "Escolha o clima mais parecido com o seu. O plano funciona offline com o clima típico dele.",
+    "hemisphereTitle": "Hemisfério",
+    "firstPlantTitle": "Pronto",
+    "firstPlantBody": "Adicione sua primeira planta: leva menos de 30 segundos."
+  },
+  "climate": {
+    "tropical": "Tropical",
+    "tropicalHint": "Quente o ano todo, úmido",
+    "arid": "Árido",
+    "aridHint": "Quente e com pouquíssima chuva",
+    "mediterranean": "Mediterrâneo",
+    "mediterraneanHint": "Verão seco, inverno ameno",
+    "temperate": "Temperado",
+    "temperateHint": "Quatro estações, chuva o ano todo",
+    "cold": "Frio",
+    "coldHint": "Invernos frios com geada",
+    "north": "Norte",
+    "south": "Sul"
+  },
+  "a11y": {
+    "plantRow": "{{name}}, {{when}}, {{ml}} mililitros, {{measure}}",
+    "photoOf": "Foto de {{name}}"
   }
 }

@@ -9,5 +9,33 @@
     "es": "Español",
     "en": "English",
     "pt-BR": "Português (Brasil)"
-  }
+  },
+  "units": {
+    "title": "Unidades",
+    "auto": "Automático",
+    "metric": "Métrico (ml, cm)",
+    "imperial": "Imperial (fl oz, in)"
+  },
+  "routine": {
+    "title": "Rutina de riego",
+    "body": "Elige de 1 a 4 días. Los riegos se mueven a esos días cuando es seguro para cada planta.",
+    "none": "Sin rutina"
+  },
+  "reminder": {
+    "title": "Recordatorio diario",
+    "time": "Hora del recordatorio",
+    "quietStart": "Descanso desde",
+    "quietEnd": "Descanso hasta"
+  },
+  "spaces": {
+    "title": "Espacios",
+    "empty": "Aún no hay espacios.",
+    "moveUp": "Subir",
+    "moveDown": "Bajar",
+    "deleteBody": "Las plantas de este espacio quedarán sin espacio."
+  },
+  "climate": {
+    "title": "Clima"
+  },
+  "languageSystem": "Idioma del dispositivo"
 }

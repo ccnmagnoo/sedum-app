@@ -1,11 +1,16 @@
+import { Redirect } from 'expo-router';
 import { NativeTabs } from 'expo-router/native-tabs';
 import { useTranslation } from 'react-i18next';
+import { useSnapshot } from '@/services/SnapshotProvider';
 import { useTheme } from '@/theme/ThemeProvider';
 
 /** Native tab bar (D-13, SPECS 4.4): Liquid Glass on iOS 26+, Material on Android. */
 export default function TabsLayout() {
   const { t } = useTranslation();
   const { colors } = useTheme();
+  const { settings } = useSnapshot();
+  // First launch: onboarding (REQ-ONB-01). Skippable, so this only happens until it is finished or skipped.
+  if (!settings.onboardingDone) return <Redirect href="/onboarding" />;
   return (
     <NativeTabs tintColor={colors.primary}>
       <NativeTabs.Trigger name="index">

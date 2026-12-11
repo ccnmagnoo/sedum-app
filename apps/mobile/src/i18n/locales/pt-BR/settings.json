@@ -9,5 +9,33 @@
     "es": "Español",
     "en": "English",
     "pt-BR": "Português (Brasil)"
-  }
+  },
+  "units": {
+    "title": "Unidades",
+    "auto": "Automático",
+    "metric": "Métrico (ml, cm)",
+    "imperial": "Imperial (fl oz, in)"
+  },
+  "routine": {
+    "title": "Rotina de rega",
+    "body": "Escolha de 1 a 4 dias. As regas mudam para esses dias quando é seguro para cada planta.",
+    "none": "Sem rotina"
+  },
+  "reminder": {
+    "title": "Lembrete diário",
+    "time": "Horário do lembrete",
+    "quietStart": "Descanso a partir de",
+    "quietEnd": "Descanso até"
+  },
+  "spaces": {
+    "title": "Espaços",
+    "empty": "Ainda não há espaços.",
+    "moveUp": "Subir",
+    "moveDown": "Descer",
+    "deleteBody": "As plantas deste espaço ficarão sem espaço."
+  },
+  "climate": {
+    "title": "Clima"
+  },
+  "languageSystem": "Idioma do dispositivo"
 }

@@ -9,5 +9,33 @@
     "es": "Español",
     "en": "English",
     "pt-BR": "Português (Brasil)"
-  }
+  },
+  "units": {
+    "title": "Units",
+    "auto": "Automatic",
+    "metric": "Metric (ml, cm)",
+    "imperial": "Imperial (fl oz, in)"
+  },
+  "routine": {
+    "title": "Watering routine",
+    "body": "Pick 1 to 4 days. Plans move to those days when it is safe for each plant.",
+    "none": "No routine"
+  },
+  "reminder": {
+    "title": "Daily reminder",
+    "time": "Reminder time",
+    "quietStart": "Quiet hours from",
+    "quietEnd": "Quiet hours until"
+  },
+  "spaces": {
+    "title": "Spaces",
+    "empty": "No spaces yet.",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "deleteBody": "Plants in this space will be left without a space."
+  },
+  "climate": {
+    "title": "Climate"
+  },
+  "languageSystem": "Device language"
 }

@@ -10,10 +10,31 @@
   },
   "actions": {
     "waterAll": "Water all",
-    "addPlant": "Add plant"
+    "addPlant": "Add plant",
+    "watered": "Watered",
+    "save": "Save",
+    "cancel": "Cancel",
+    "done": "Done",
+    "next": "Next",
+    "skip": "Skip",
+    "edit": "Edit",
+    "rename": "Rename",
+    "delete": "Delete",
+    "takePhoto": "Take photo",
+    "choosePhoto": "Choose from library",
+    "postpone": "Postpone 1 day",
+    "stillWet": "Still moist, check in 2 days",
+    "archive": "Archive plant",
+    "allow": "Allow reminders",
+    "notNow": "Not now",
+    "turnOn": "Turn on"
   },
   "state": {
-    "dbError": "We couldn't open your data. Close and reopen the app; your plants are still saved."
+    "dbError": "We couldn't open your data. Close and reopen the app; your plants are still saved.",
+    "notificationsOff": "Reminders are off. Turn them on to get one summary a day.",
+    "noSpace": "No space",
+    "photoError": "We couldn't save the photo. Your plant is saved without it.",
+    "saveError": "We couldn't save that change. Please try again."
   },
   "gallery": {
     "title": "Component gallery",
@@ -23,5 +44,59 @@
     "language": "Language: {{value}}",
     "sampleCard": "Echeveria",
     "sampleBody": "Next watering: Wednesday"
+  },
+  "greeting": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening"
+  },
+  "dates": {
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "yesterday": "Yesterday"
+  },
+  "notifications": {
+    "channel": "Daily summary",
+    "title": "Today's round",
+    "body_one": "Time for {{names}} · ≈ {{ml}} ml",
+    "body_other": "Time for {{names}} · ≈ {{ml}} ml",
+    "bodyMore_one": "Time for {{names}} and {{count}} more · ≈ {{ml}} ml",
+    "bodyMore_other": "Time for {{names}} and {{count}} more · ≈ {{ml}} ml",
+    "check": "Check the soil of {{names}}",
+    "checkMore_one": "Check the soil of {{names}} and {{count}} more",
+    "checkMore_other": "Check the soil of {{names}} and {{count}} more",
+    "actionWatered": "Watered ✓",
+    "actionStillWet": "Still moist (+2 days)",
+    "actionPostpone": "Postpone 1 day"
+  },
+  "onboarding": {
+    "welcomeBody": "We tell you when and how much to water each plant, with household measures and no guesswork.",
+    "start": "Get started",
+    "languageTitle": "Language",
+    "notificationsTitle": "One reminder a day",
+    "notificationsBody": "A single summary at the time you choose, never during your quiet hours. You can change it in Settings.",
+    "climateTitle": "Where do your plants live?",
+    "climateBody": "Choose the climate closest to yours. Plans work offline with typical weather for it.",
+    "hemisphereTitle": "Hemisphere",
+    "firstPlantTitle": "Ready",
+    "firstPlantBody": "Add your first plant: it takes less than 30 seconds."
+  },
+  "climate": {
+    "tropical": "Tropical",
+    "tropicalHint": "Warm all year, humid",
+    "arid": "Dry",
+    "aridHint": "Hot, very little rain",
+    "mediterranean": "Mediterranean",
+    "mediterraneanHint": "Dry summer, mild winter",
+    "temperate": "Temperate",
+    "temperateHint": "Four seasons, rain all year",
+    "cold": "Cold",
+    "coldHint": "Cold winters with frost",
+    "north": "Northern",
+    "south": "Southern"
+  },
+  "a11y": {
+    "plantRow": "{{name}}, {{when}}, {{ml}} millilitres, {{measure}}",
+    "photoOf": "Photo of {{name}}"
   }
 }
