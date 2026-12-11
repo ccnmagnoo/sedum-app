@@ -17,5 +17,46 @@
   ],
   "icons": [],
   "images": [],
-  "data": []
+  "data": [
+    {
+      "name": "Climate normals: tropical (Rio de Janeiro (Saúde))",
+      "use": "packages/catalog/climate-zones.json",
+      "period": "1981-2010 (temperature); 1961-1990 (precipitation)",
+      "source": "Instituto Nacional de Meteorologia (INMET), as tabulated in https://en.wikipedia.org/wiki/Rio_de_Janeiro (Climate)",
+      "retrieved": "2026-12-11",
+      "review_status": "draft"
+    },
+    {
+      "name": "Climate normals: arid (Phoenix Sky Harbor International Airport)",
+      "use": "packages/catalog/climate-zones.json",
+      "period": "1991-2020",
+      "source": "NOAA NCEI climate normals, as tabulated in https://en.wikipedia.org/wiki/Phoenix,_Arizona (Climate)",
+      "retrieved": "2026-12-11",
+      "review_status": "draft"
+    },
+    {
+      "name": "Climate normals: mediterranean (Santiago, Quinta Normal)",
+      "use": "packages/catalog/climate-zones.json",
+      "period": "1991-2020",
+      "source": "Dirección Meteorológica de Chile, as tabulated in https://en.wikipedia.org/wiki/Santiago (Climate)",
+      "retrieved": "2026-12-11",
+      "review_status": "draft"
+    },
+    {
+      "name": "Climate normals: temperate (Buenos Aires Central Observatory (Agronomía))",
+      "use": "packages/catalog/climate-zones.json",
+      "period": "1991-2020",
+      "source": "Servicio Meteorológico Nacional (SMN), as tabulated in https://en.wikipedia.org/wiki/Buenos_Aires (Climate)",
+      "retrieved": "2026-12-11",
+      "review_status": "draft"
+    },
+    {
+      "name": "Climate normals: cold (Chicago O'Hare International Airport)",
+      "use": "packages/catalog/climate-zones.json",
+      "period": "1991-2020",
+      "source": "NOAA NCEI climate normals, as tabulated in https://en.wikipedia.org/wiki/Chicago (Climate)",
+      "retrieved": "2026-12-11",
+      "review_status": "draft"
+    }
+  ]
 }
