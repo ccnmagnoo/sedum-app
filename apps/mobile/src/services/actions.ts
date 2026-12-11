@@ -5,7 +5,9 @@ import { correctToStillWet, recordSnooze, recordWatering, type EventSource, type
 import { saveHome, type HomeLocation } from '@/data/locationRepo';
 import { addPhoto, archivePlant, createPlant, updatePlant, type PlantPatch } from '@/data/plantsRepo';
 import { saveSetting } from '@/data/settingsRepo';
-import { createSpace, deleteSpace, renameSpace, reorderSpaces } from '@/data/spacesRepo';
+import { createSpace, deleteSpace, renameSpace, reorderSpaces, setSpaceIcon } from '@/data/spacesRepo';
+import { suggestSpaceIcon } from '@/features/spaces/domain/spaceIcon';
+import type { SpaceGlyph } from '@/theme/glyphs';
 import { quickAddRecord, type QuickAddChoices } from '@/features/plants/domain/plant';
 import type { Settings } from '@/features/settings/domain/settings';
 import { instantAtLocal } from '@/features/time/domain/localDate';
@@ -101,11 +103,16 @@ export function setHome(home: HomeLocation): void {
 }
 
 export const spaces = {
-  create(name: string): string {
+  /** New space; the icon is suggested from the name ("Baño" → bath) unless one is chosen. */
+  create(name: string, icon: SpaceGlyph = suggestSpaceIcon(name)): string {
     const id = newId();
-    createSpace(database, id, name);
+    createSpace(database, id, name, icon);
     bump();
     return id;
+  },
+  setIcon(id: string, icon: SpaceGlyph) {
+    setSpaceIcon(database, id, icon);
+    bump();
   },
   rename(id: string, name: string) {
     renameSpace(database, id, name);

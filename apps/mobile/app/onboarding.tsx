@@ -1,11 +1,10 @@
 import { CLIMATE_ZONES, type ClimateZone, type Hemisphere } from '@sedum/catalog';
-import { APP_NAME } from '@sedum/shared/brand';
 import { space } from '@sedum/shared/theme';
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
-import { Button, ChoiceChips, Screen, Text } from '@/components';
+import { Button, ChoiceChips, Logo, Screen, Text } from '@/components';
 import { LANGUAGE_CHOICES, type LanguageChoice } from '@/features/settings/domain/settings';
 import { setHome, setSetting } from '@/services/actions';
 import { requestNotifications } from '@/services/notifications';
@@ -36,12 +35,7 @@ export default function Onboarding() {
     <Screen>
       {step === 'welcome' && (
         <View style={styles.block}>
-          <Text variant="display" accessibilityRole="header">
-            {APP_NAME}
-          </Text>
-          <Text variant="title" color="primary">
-            {t('common:brand.tagline')}
-          </Text>
+          <Logo withName />
           <Text>{t('common:onboarding.welcomeBody')}</Text>
           <Button label={t('common:onboarding.start')} onPress={next} />
         </View>

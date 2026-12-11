@@ -13,6 +13,8 @@ import { instantAtLocal } from '@/features/time/domain/localDate';
 import { lengthText } from '@/features/watering/ui/format';
 import { addPlant, spaces as spaceActions } from '@/services/actions';
 import { pickPhoto, type PickedPhoto } from '@/services/photos';
+import { plantGlyph } from '@/features/plants/domain/glyph';
+import { spaceIconOf } from '@/features/spaces/domain/spaceIcon';
 import { useSnapshot } from '@/services/SnapshotProvider';
 
 type Step = 'photo' | 'species' | 'growth' | 'pot' | 'last' | 'space';
@@ -98,6 +100,7 @@ export default function AddPlant() {
               key={sp.id}
               label={commonName(sp, labels.lang)}
               value={sp.scientific_name}
+              glyph={plantGlyph(sp.genus, sp.profile_id)}
               onPress={() => {
                 setSpecies(sp);
                 setGrowth(null);
@@ -121,7 +124,7 @@ export default function AddPlant() {
               setSpecies(null);
               setStep('pot');
             }}
-            choices={GROWTH_FORMS.map((g) => ({ value: g, label: t(`plants:growth.${g}`) }))}
+            choices={GROWTH_FORMS.map((g) => ({ value: g, label: t(`plants:growth.${g}`), glyph: plantGlyph(null, g) }))}
           />
         </View>
       )}
@@ -172,7 +175,7 @@ export default function AddPlant() {
             label={t('plants:add.spaceTitle')}
             selected={null}
             onSelect={(id) => void finish(id)}
-            choices={[...s.spaces.map((sp) => ({ value: sp.id, label: sp.name })), { value: NO_SPACE, label: t('common:state.noSpace') }]}
+            choices={[...s.spaces.map((sp) => ({ value: sp.id, label: sp.name, glyph: spaceIconOf(sp) })), { value: NO_SPACE, label: t('common:state.noSpace') }]}
           />
           <TextField label={t('plants:add.newSpace')} placeholder={t('plants:add.spaceName')} value={newSpace} onChangeText={setNewSpace} />
           <Button label={t('plants:add.finish')} disabled={saving} onPress={() => void finish(newSpace.trim() ? 'new' : NO_SPACE)} />

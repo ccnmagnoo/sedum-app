@@ -32,7 +32,21 @@
     "empty": "No spaces yet.",
     "moveUp": "Move up",
     "moveDown": "Move down",
-    "deleteBody": "Plants in this space will be left without a space."
+    "deleteBody": "Plants in this space will be left without a space.",
+    "iconTitle": "Icon",
+    "icons": {
+      "living": "Living room",
+      "bedroom": "Bedroom",
+      "kitchen": "Kitchen",
+      "bathroom": "Bathroom",
+      "office": "Desk",
+      "window": "Window",
+      "balcony": "Balcony",
+      "garden": "Garden or terrace",
+      "entrance": "Entrance",
+      "shelf": "Shelf",
+      "other": "Other"
+    }
   },
   "climate": {
     "title": "Climate"

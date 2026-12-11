@@ -32,7 +32,21 @@
     "empty": "Ainda não há espaços.",
     "moveUp": "Subir",
     "moveDown": "Descer",
-    "deleteBody": "As plantas deste espaço ficarão sem espaço."
+    "deleteBody": "As plantas deste espaço ficarão sem espaço.",
+    "iconTitle": "Ícone",
+    "icons": {
+      "living": "Sala",
+      "bedroom": "Quarto",
+      "kitchen": "Cozinha",
+      "bathroom": "Banheiro",
+      "office": "Escritório",
+      "window": "Janela",
+      "balcony": "Varanda",
+      "garden": "Jardim ou terraço",
+      "entrance": "Entrada",
+      "shelf": "Prateleira",
+      "other": "Outro"
+    }
   },
   "climate": {
     "title": "Clima"

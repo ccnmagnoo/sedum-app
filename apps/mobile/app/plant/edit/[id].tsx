@@ -10,6 +10,7 @@ import { INDOOR_LIGHTS, MATERIALS, OUTDOOR_LIGHTS, SIZES, STAGES, SUBSTRATES, ty
 import { usePlantLabels } from '@/features/plants/ui/usePlantLabels';
 import { lengthText } from '@/features/watering/ui/format';
 import { editPlant } from '@/services/actions';
+import { spaceIconOf } from '@/features/spaces/domain/spaceIcon';
 import { useSnapshot } from '@/services/SnapshotProvider';
 
 const NO_SPACE = '__none__';
@@ -71,7 +72,7 @@ export default function EditPlant() {
           label={t('plants:field.space')}
           selected={draft.spaceId ?? NO_SPACE}
           onSelect={(v) => set({ spaceId: v === NO_SPACE ? null : v })}
-          choices={[...s.spaces.map((sp) => ({ value: sp.id, label: sp.name })), { value: NO_SPACE, label: t('common:state.noSpace') }]}
+          choices={[...s.spaces.map((sp) => ({ value: sp.id, label: sp.name, glyph: spaceIconOf(sp) })), { value: NO_SPACE, label: t('common:state.noSpace') }]}
         />
       </View>
 

@@ -1,5 +1,4 @@
 import { CLIMATE_ZONES, type ClimateZone, type Hemisphere } from '@sedum/catalog';
-import { APP_NAME } from '@sedum/shared/brand';
 import { space } from '@sedum/shared/theme';
 import DateTimePicker, { type DateTimePickerEvent } from '@react-native-community/datetimepicker';
 import Constants from 'expo-constants';
@@ -7,7 +6,7 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
-import { Button, Card, ChoiceChips, ListItem, Screen, SectionHeader, Text } from '@/components';
+import { Button, Card, ChoiceChips, ListItem, Logo, Screen, SectionHeader, Text } from '@/components';
 import { LANGUAGE_CHOICES, type LanguageChoice, type Settings } from '@/features/settings/domain/settings';
 import { parseClock } from '@/features/time/domain/localDate';
 import { setHome, setSetting } from '@/services/actions';
@@ -107,8 +106,7 @@ export default function SettingsScreen() {
         <Text variant="overline" color="inkMuted">
           {t('settings:about').toLocaleUpperCase()}
         </Text>
-        <Text variant="title">{APP_NAME}</Text>
-        <Text color="inkMuted">{t('common:brand.tagline')}</Text>
+        <Logo scale={3} withName />
         <Text variant="callout" color="inkMuted">
           {t('settings:version', { value: Constants.expoConfig?.version ?? '' })}
         </Text>

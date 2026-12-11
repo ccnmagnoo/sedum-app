@@ -9,15 +9,19 @@ export function listSpaces(db: Db): Space[] {
   return db.select().from(spaces).orderBy(asc(spaces.sort), asc(spaces.name)).all();
 }
 
-export function createSpace(db: Db, id: string, name: string): Space {
+export function createSpace(db: Db, id: string, name: string, icon: string | null = null): Space {
   const top = db.select({ m: max(spaces.sort) }).from(spaces).get()?.m ?? -1;
-  const row: Space = { id, name: name.trim(), icon: null, sort: top + 1 };
+  const row: Space = { id, name: name.trim(), icon, sort: top + 1 };
   db.insert(spaces).values(row).run();
   return row;
 }
 
 export function renameSpace(db: Db, id: string, name: string): void {
   db.update(spaces).set({ name: name.trim() }).where(eq(spaces.id, id)).run();
+}
+
+export function setSpaceIcon(db: Db, id: string, icon: string): void {
+  db.update(spaces).set({ icon }).where(eq(spaces.id, id)).run();
 }
 
 /** Persists a new order: `ids` from first to last. */

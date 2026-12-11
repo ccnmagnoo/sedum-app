@@ -2,6 +2,7 @@ import { getLocales } from 'expo-localization';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { Language } from '@/i18n/languages';
+import { plantGlyph } from '@/features/plants/domain/glyph';
 import { displayName } from '@/features/plants/domain/names';
 import type { PlantRecord } from '@/features/plants/domain/plant';
 import { resolveUnitSystem } from '@/features/settings/domain/settings';
@@ -27,6 +28,7 @@ export function usePlantLabels() {
         const path = s.covers.get(p.id) ?? null;
         return path && list ? listImage(path) : path;
       },
+      glyph: (p: PlantRecord) => plantGlyph(p.speciesId ? SPECIES_BY_ID.get(p.speciesId)?.genus : null, p.profileId),
       volume: (ml: number) => volumeText(tx, ml, system, lang),
       measure: (ml: number) => measureText(tx, ml),
       day: (date: string) => dayLabel(tx, date, s.today, lang),

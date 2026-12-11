@@ -65,7 +65,7 @@ export default function PlantScreen() {
   return (
     <Screen>
       <Stack.Screen options={{ title: name }} />
-      <PlantPhoto uri={labels.photo(plant, false)} variant="hero" label={t('common:a11y.photoOf', { name })} />
+      <PlantPhoto uri={labels.photo(plant, false)} variant="hero" label={t('common:a11y.photoOf', { name })} glyph={labels.glyph(plant)} />
       {!labels.photo(plant, false) ? (
         <Button
           kind="secondary"

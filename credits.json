@@ -15,8 +15,22 @@
       "source": "node_modules/@expo-google-fonts/dm-sans/LICENSE_FONT"
     }
   ],
-  "icons": [],
-  "images": [],
+  "icons": [
+    {
+      "name": "Sedum space and plant-type glyphs",
+      "use": "apps/mobile/src/theme/glyphs.ts",
+      "license": "Original work for Sedum (no third-party icon set)",
+      "verified": "2026-12-11"
+    }
+  ],
+  "images": [
+    {
+      "name": "Sedum rosette mark (app icon, adaptive icon, splash, favicon)",
+      "use": "packages/shared/src/logo.ts → apps/mobile/assets/*.png, docs/brand/*.svg",
+      "license": "Original work for Sedum, generated from code by packages/shared/scripts/brand-icons.ts",
+      "verified": "2026-12-11"
+    }
+  ],
   "data": [
     {
       "name": "Climate normals: tropical (Rio de Janeiro (Saúde))",

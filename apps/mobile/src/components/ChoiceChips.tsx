@@ -1,9 +1,11 @@
 import { layout, radius, space } from '@sedum/shared/theme';
 import { Pressable, StyleSheet, View } from 'react-native';
+import type { PlantGlyph, SpaceGlyph } from '@/theme/glyphs';
 import { useTheme } from '@/theme/ThemeProvider';
+import { Glyph } from './Glyph';
 import { Text } from './Text';
 
-export type Choice<T extends string> = { value: T; label: string; hint?: string };
+export type Choice<T extends string> = { value: T; label: string; hint?: string; glyph?: PlantGlyph | SpaceGlyph };
 
 type Props<T extends string> = {
   label: string;
@@ -35,9 +37,12 @@ export function ChoiceChips<T extends string>({ label, choices, selected, onSele
               { backgroundColor: on ? colors.primary : colors.surface, borderColor: on ? colors.primary : colors.hairline, opacity: pressed ? 0.85 : 1 },
             ]}
           >
-            <Text variant="bodyStrong" color={on ? 'primaryOn' : 'ink'}>
-              {c.label}
-            </Text>
+            <View style={styles.labelRow}>
+              {c.glyph ? <Glyph name={c.glyph} color={on ? 'primaryOn' : 'primary'} /> : null}
+              <Text variant="bodyStrong" color={on ? 'primaryOn' : 'ink'} style={styles.label}>
+                {c.label}
+              </Text>
+            </View>
             {c.hint ? (
               <Text variant="callout" color={on ? 'primaryOn' : 'inkMuted'}>
                 {c.hint}
@@ -53,6 +58,8 @@ export function ChoiceChips<T extends string>({ label, choices, selected, onSele
 const styles = StyleSheet.create({
   wrap: { flexDirection: 'row', flexWrap: 'wrap', gap: space.xs },
   stack: { gap: space.xs },
+  labelRow: { flexDirection: 'row', alignItems: 'center', gap: space.xs },
+  label: { flexShrink: 1 },
   chip: {
     minHeight: layout.minTouchTarget,
     paddingHorizontal: space.md,

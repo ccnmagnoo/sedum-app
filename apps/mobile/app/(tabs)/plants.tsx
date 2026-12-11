@@ -34,7 +34,7 @@ export default function PlantsScreen() {
     const next = plan ? t('plants:nextOn', { date: labels.day(plan.dueDate) }) : '';
     return (
       <Pressable accessibilityRole="button" accessibilityLabel={`${name}, ${next}`} onPress={() => router.push(`/plant/${item.id}`)} style={styles.cell}>
-        <PlantPhoto uri={labels.photo(item)} variant="hero" label={name} />
+        <PlantPhoto uri={labels.photo(item)} variant="hero" label={name} glyph={labels.glyph(item)} />
         <Text variant="headline" numberOfLines={2}>
           {name}
         </Text>

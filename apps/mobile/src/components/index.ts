@@ -12,3 +12,5 @@ export { Screen } from './Screen';
 export { SectionHeader } from './SectionHeader';
 export { Text } from './Text';
 export { TextField } from './TextField';
+export { Glyph } from './Glyph';
+export { Logo } from './Logo';

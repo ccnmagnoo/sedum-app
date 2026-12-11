@@ -10,6 +10,8 @@ import { usePlantLabels } from '@/features/plants/ui/usePlantLabels';
 import { dayPart, localMinutesIn } from '@/features/time/domain/localDate';
 import { water } from '@/services/actions';
 import { notificationsGranted, requestNotifications } from '@/services/notifications';
+import type { Space } from '@/data/spacesRepo';
+import { spaceIconOf } from '@/features/spaces/domain/spaceIcon';
 import { useSnapshot } from '@/services/SnapshotProvider';
 import { useAppStore } from '@/state/appStore';
 
@@ -28,7 +30,7 @@ export default function TodayScreen() {
   );
 
   const byId = new Map(s.plants.map((p) => [p.id, p]));
-  const spaceName = new Map(s.spaces.map((sp) => [sp.id, sp.name]));
+  const spaceById = new Map(s.spaces.map((sp) => [sp.id, sp]));
   const { summary, groups, upcoming } = s.round;
   const totalMeasure = summary.totalMl > 0 && friendlyMeasure(summary.totalMl, false) ? labels.measure(summary.totalMl) : null;
 
@@ -74,7 +76,10 @@ export default function TodayScreen() {
 
       {groups.map((g) => (
         <View key={g.spaceId ?? 'none'} style={styles.group}>
-          <SectionHeader title={g.spaceId ? (spaceName.get(g.spaceId) ?? '') : t('common:state.noSpace')} />
+          <SectionHeader
+            title={g.spaceId ? (spaceById.get(g.spaceId)?.name ?? '') : t('common:state.noSpace')}
+            glyph={g.spaceId && spaceById.get(g.spaceId) ? spaceIconOf(spaceById.get(g.spaceId) as Space) : undefined}
+          />
           {g.items.map(({ plan, plantId, waiting }) => {
             const p = byId.get(plantId);
             if (!p) return null;
@@ -87,6 +92,7 @@ export default function TodayScreen() {
                 key={plantId}
                 name={name}
                 photo={labels.photo(p)}
+                glyph={labels.glyph(p)}
                 primary={[measure, volume].filter(Boolean).join(' · ')}
                 secondary={waiting ? t('watering:today.waiting') : plan.reminder === 'CHECK' ? t('watering:checkHint') : undefined}
                 accessibilityLabel={t('common:a11y.plantRow', { name, when: what, ml: plan.volumeMl, measure: measure ?? '' })}

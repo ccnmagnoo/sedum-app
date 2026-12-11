@@ -2,6 +2,7 @@ import { layout, radius, space } from '@sedum/shared/theme';
 import { useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import Animated, { FadeIn, useReducedMotion, ZoomIn } from 'react-native-reanimated';
+import type { PlantGlyph } from '@/theme/glyphs';
 import { useTheme } from '@/theme/ThemeProvider';
 import { PlantPhoto } from './PlantPhoto';
 import { Text } from './Text';
@@ -9,6 +10,7 @@ import { Text } from './Text';
 type Props = {
   name: string;
   photo: string | null;
+  glyph?: PlantGlyph;
   primary: string;
   secondary?: string;
   accessibilityLabel: string;
@@ -18,14 +20,14 @@ type Props = {
 };
 
 /** Row of Today and lists: photo, name, measure + ml, and one action. */
-export function PlantRow({ name, photo, primary, secondary, accessibilityLabel, onOpen, action }: Props) {
+export function PlantRow({ name, photo, glyph, primary, secondary, accessibilityLabel, onOpen, action }: Props) {
   const { colors } = useTheme();
   const reduce = useReducedMotion();
   const [done, setDone] = useState(false);
   return (
     <View style={styles.row}>
       <Pressable accessibilityRole="button" accessibilityLabel={accessibilityLabel} onPress={onOpen} style={styles.main}>
-        <PlantPhoto uri={photo} variant="thumb" label={name} />
+        <PlantPhoto uri={photo} variant="thumb" label={name} glyph={glyph} />
         <View style={styles.text}>
           <Text variant="headline" numberOfLines={2}>
             {name}

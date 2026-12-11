@@ -1,29 +1,26 @@
 import { radius, size } from '@sedum/shared/theme';
 import { Image } from 'expo-image';
 import { StyleSheet, View } from 'react-native';
-import Svg, { Path } from 'react-native-svg';
+import type { PlantGlyph } from '@/theme/glyphs';
 import { useTheme } from '@/theme/ThemeProvider';
+import { Glyph } from './Glyph';
 
-type Props = { uri: string | null; variant: 'thumb' | 'hero'; label: string };
+type Props = { uri: string | null; variant: 'thumb' | 'hero'; label: string; glyph?: PlantGlyph };
 
 /**
- * The plant's own photo is the protagonist (SPECS 19.1). Without one, a quiet sprout mark stands in until the
- * original botanical illustration set arrives.
+ * The plant's own photo is the protagonist (SPECS 19.1). Without one, the plant type's glyph on `primarySoft`
+ * stands in (SPECS 19.6).
  */
-export function PlantPhoto({ uri, variant, label }: Props) {
+export function PlantPhoto({ uri, variant, label, glyph = 'sprout' }: Props) {
   const { colors } = useTheme();
   const box = variant === 'thumb' ? styles.thumb : styles.hero;
   if (uri) {
     return <Image source={{ uri }} style={[box, { backgroundColor: colors.surface2 }]} contentFit="cover" transition={180} accessibilityLabel={label} accessible />;
   }
-  const mark = variant === 'thumb' ? size.icon * 1.4 : size.thumb;
+  const scale = variant === 'thumb' ? size.thumb / size.icon / 2 : size.hero / size.icon / 2.5;
   return (
     <View style={[box, styles.placeholder, { backgroundColor: colors.primarySoft }]} accessible accessibilityLabel={label}>
-      <Svg width={mark} height={mark} viewBox="0 0 24 24">
-        <Path d="M12 21v-8" stroke={colors.primary} strokeWidth={1.6} strokeLinecap="round" />
-        <Path d="M12 13c0-4 3-7 7-7 0 4-3 7-7 7Z" fill={colors.primary} opacity={0.85} />
-        <Path d="M12 15c0-3-2.4-5.5-6-5.5 0 3 2.4 5.5 6 5.5Z" fill={colors.primary} opacity={0.6} />
-      </Svg>
+      <Glyph name={glyph} scale={scale} />
     </View>
   );
 }

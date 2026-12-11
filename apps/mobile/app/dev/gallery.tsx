@@ -5,7 +5,8 @@ import { Redirect } from 'expo-router';
 import { useMemo } from 'react';
 import { I18nextProvider, useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
-import { Banner, Button, Card, ChoiceChips, EmptyState, ListItem, PlantPhoto, PlantRow, PotGauge, ReminderBadge, Screen, SectionHeader, Text, TextField } from '@/components';
+import { Banner, Button, Card, ChoiceChips, EmptyState, Glyph, ListItem, Logo, PlantPhoto, PlantRow, PotGauge, ReminderBadge, Screen, SectionHeader, Text, TextField } from '@/components';
+import { PLANT_GLYPH_KEYS, SPACE_GLYPH_KEYS } from '@/theme/glyphs';
 import { measureText, volumeText, type Translate } from '@/features/watering/ui/format';
 import i18n from '@/i18n';
 import { SUPPORTED_LANGUAGES, type Language } from '@/i18n/languages';
@@ -16,7 +17,7 @@ const FONT_SCALES = [1, 1.5, 2];
 
 /** Every component used in a screen, in light/dark × 3 font scales × 3 languages (REQ-UX-08). Dev builds only. */
 function Specimen() {
-  const { t, i18n: inst } = useTranslation(['common', 'watering', 'plants']);
+  const { t, i18n: inst } = useTranslation(['common', 'watering', 'plants', 'settings']);
   const tx = t as unknown as Translate;
   const { colors } = useTheme();
   const measure = measureText(tx, 150);
@@ -77,6 +78,20 @@ function Specimen() {
       <ListItem label={t('plants:field.pot')} value="M" onPress={() => undefined} />
       <TextField label={t('plants:add.nameLabel')} placeholder={t('plants:add.searchPlaceholder')} />
       <Banner body={t('common:state.notificationsOff')} action={{ label: t('common:actions.turnOn'), onPress: () => undefined }} />
+      <Logo withName />
+      <SectionHeader title={t('settings:spaces.title')} glyph="balcony" />
+      <View style={styles.glyphs}>
+        {SPACE_GLYPH_KEYS.map((k) => (
+          <Glyph key={k} name={k} scale={1.4} />
+        ))}
+      </View>
+      <View style={styles.glyphs}>
+        {PLANT_GLYPH_KEYS.map((k) => (
+          <Glyph key={k} name={k} scale={1.4} />
+        ))}
+      </View>
+      <PlantPhoto uri={null} variant="thumb" glyph="cactus" label={t('plants:growth.cactus')} />
+      <ListItem glyph="rosette" label={t('plants:growth.succulent_rosette')} value="Echeveria elegans" onPress={() => undefined} />
       <EmptyState body={t('watering:today.empty')} />
       <Button label={t('common:actions.waterAll')} onPress={() => undefined} />
       <Button kind="secondary" label={t('common:actions.addPlant')} onPress={() => undefined} />
@@ -120,4 +135,5 @@ export default function GalleryScreen() {
 const styles = StyleSheet.create({
   variant: { gap: space.xs },
   specimen: { gap: space.sm, padding: space.md },
+  glyphs: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
 });

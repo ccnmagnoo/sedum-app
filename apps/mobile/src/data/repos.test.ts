@@ -6,7 +6,7 @@ import { defaultHome, guessHemisphere, loadHome, saveHome } from './locationRepo
 import { savePlans, previousDueDates } from './plansRepo';
 import { addPhoto, archivePlant, coverPhotos, createPlant, getPlant, listActivePlants, updatePlant } from './plantsRepo';
 import { loadSettings, saveSetting } from './settingsRepo';
-import { createSpace, deleteSpace, listSpaces, renameSpace, reorderSpaces } from './spacesRepo';
+import { createSpace, deleteSpace, listSpaces, renameSpace, reorderSpaces, setSpaceIcon } from './spacesRepo';
 import { planForPlant } from '@/features/watering/domain/plan';
 
 let db: Db;
@@ -50,6 +50,13 @@ describe('spaces repo', () => {
     deleteSpace(db, 's1');
     expect(listSpaces(db)).toHaveLength(1);
     expect(getPlant(db, 'p1')?.spaceId).toBeNull();
+  });
+
+  it('stores the chosen icon and lets it change', () => {
+    createSpace(db, 's3', 'Baño', 'bathroom');
+    expect(listSpaces(db).find((s) => s.id === 's3')?.icon).toBe('bathroom');
+    setSpaceIcon(db, 's3', 'window');
+    expect(listSpaces(db).find((s) => s.id === 's3')?.icon).toBe('window');
   });
 });
 
